@@ -2,6 +2,7 @@ const items = {
     windbite: {
         title: "Windbite Dagger",
         tier: "Windbite",
+        description: "Your Secondary's GCD becomes 0.5s, but its damage is reduced by 60%",
         summary: "You as a character were made for this item. Pyromancer's secondary gems, even s2, don't care about the damage as much as the action of being cast",
         synergies: {
             items: [
@@ -26,6 +27,7 @@ const items = {
     },
     bonnet: {
         title: "Old Bonnet",
+        description: "Abilities and loot that hit once now deal 250 damage, regardless of other loot effects or ability effects.",
         tier: "S+",
         summary: "Boosts your base Primary immediately, making every cdr way stronger. More importantly, Bonnet boosts most of the loot you want to be clicking anyway, like Lion Charm or Sparrow Feather, or even the random bows. I will not list all of them, but you get the idea",
 
@@ -35,7 +37,7 @@ const items = {
                 "E1",
                 "R2"
             ],
-            note: "One important note is that only buffs (like Abyssal Flame or Flow Str) will work after Old Bonnet boost, and something like Giant Stone Club or E1's % boost is negated. Another is that Altair Dagger and Tiny Hourglass scale favourably with Bonnet (hourglass also adds 250 each time, while Altair's 30% is on top of the 250)"
+            note: "One important note is that only buffs (like Abyssal Flame or Flow Str) will work after Old Bonnet boost, and something like Giant Stone Club or E1's % boost is negated. Charge and debuffs work as usual. Another is that Altair Dagger and Tiny Hourglass scale favourably with Bonnet (hourglass also adds 250 each time, while Altair's 30% is on top of the 250)"
         },
 
         give: [
@@ -69,6 +71,7 @@ const items = {
     
     giant_club: {
         title: "Giant Stone Club",
+        description: " 	Your Primary deals 70% more damage. Its GCD is increased by 0.6s. Your movement speed is also moderately reduced.",
         tier: "S+",
         summary: "Your primary has 0gcd, and therefore completely negates the gcd downside of this. You're also a fast character at +1 movement speed and no slow other than Primary, so the -2 from \"moderately reduced\" doesn't matter much",
         synergies: {
@@ -102,6 +105,7 @@ const items = {
     },
     obi_rod: {
         title: "Obsidian Rod",
+        description: "Your Special's strength becomes the total cooldown time of all your abilities and loot, in seconds, multiplied by 10, divided by the times it hits your target (Maximum of 1000 total).",
         tier: "A",
         summary: "Unfortunately this item is positive at base on you (+40, +60 with charge) and scales fairly well. I personally do not like this item, because it forces you into a certain type of run, that runs counter to what you usually want to be doing, but it is pretty strong when it does work out, and can't really actively brick you",
         synergies: {
@@ -135,6 +139,7 @@ const items = {
     },
     timespace: {
         title: "Timespace Dagger",
+        description: "Your Secondary's strength becomes your Special and Defensive's cooldown added together, multiplied by 10, divided by the times your Secondary hits your target. (Maximum of 500 total).",
         tier: "S",
         summary: "Extremely strong at base, is a +170 gain on your most spammable ability, and takes a LOT of cdr to be negative. To put into perspective how ridiculous Timespace is, even buying E3 and having Firescale Corset active is still +50. If you already have Windbite, you can try to give Timespace up to someone else, but Timespace is still good. Even when you don't build around this, it boasts a huge early game dps increase",
         synergies: {
@@ -180,6 +185,7 @@ const items = {
     },
     darkglass: {
         title: "Darkglass Spear",
+        description: "Your Primary's strength becomes your Special's cooldown, multiplied by 30, minus your Secondary's strength, divided by the times your Primary hits your target (Maximum of 500 total).",
         tier: "S+",
         summary: "Darkglass singlehandedly makes Primary your main source of damage. Completely ridiculous increase, at +170, and unlike Timespace, can be supercharged or omegacharged. Darkglass's base damage scales with every % damage boost and buffs that apply to your Primary, like Giant Stone Club and Flow Str, so both e1 and e2's buffs will apply to your Darkglass Primary. Far less contested than Timespace, and you are the true best user for it, so you can safely pick it and be right.",
         synergies: {
@@ -215,6 +221,7 @@ const items = {
 
     haunted_gloves: {
         title: "Haunted Gloves",
+        description: "Abilities and loot that hit for 100 damage or less now hit for 100 damage, regardless of other loot effects.",
         tier: "S",
         summary: "Doubles your Secondary's damage, boosts a lot of the loot you pick up, like doubling Sparrow Feather and more than doubling Bloodflower Brooch. Gloves priority is given at base, however, if you have any loot that is significantly boosted by Gloves, you are always the priority. Something like Brooch Gloves is far stronger than any gain Dancer has.",
         synergies: {
@@ -245,6 +252,7 @@ const items = {
     },
     crown_of_love: {
         title: "Crown of Love",
+        description: "Whenever you activate the longest cooldown among your abilities and loot, deal 400 damage in a large radius around you.",
         tier: "S",
         summary: "Goes on your Defensive at base, but very easy to make this a spammable item, either with Rabbitluck g4, or by putting it on your special with r3, o4, s4. One of the only items that makes o3 pickable if you already have o4/s4 to make your longest cd 12s",
         synergies: {
@@ -291,6 +299,7 @@ const items = {
 
     lion_charm: {
         title: "Lion Charm",
+        description: "Deal 180 damage to nearby enemies when an ability or loot with a cooldown is activated.",
         tier: "S+",
         summary: "Highly contested item, and for a reason, every character can use this well to some degree. Your entire gameplan is built in a way, that, as a side effect, maximises Lion Charm. As a result, at your best, you are the fastest proccer of Lion Charm in the game. You already prioritise cdr, low cd items, you have 2 gems (o2 and e2) that heavily boost proccing them, your Primary is a 3s ogcd ability, and your best Special is a low cd ogcd ability.",
         synergies: {
@@ -337,6 +346,7 @@ const items = {
     },
     blackhole_charm: {
         title: "Blackhole Charm",
+        description: "Deal 200 damage to all enemies when you use an ability or loot item with a cooldown of 10s or more. Hits one extra time for every 10s longer the cooldown is than that, up to 5 times.",
         tier: "S",
         summary: "Goes on your Special and Defensive. To be noted, this hits all enemies screenwide, unlike most of the other \"on x trigger\" items, so it's stronger than usual into Subterra Sanctum or Churchmouse Street",
         synergies: {
@@ -389,6 +399,7 @@ const items = {
     },
     firescale: {
         title: "Firescale Corset",
+        description: "All of your cooldowns are reduced by 3s. If you use your Defensive, this effect ends until the end of battle.",
         tier: "S+",
         summary: "Highly contested item, however, if this is your first cdr and there isn't rabbitluck in the team, you are the best user. Instantly puts primary at ogcd, e3 to 3s and works very nicely with the items you usually want to click",
         synergies: {
@@ -430,6 +441,7 @@ const items = {
     },
     mermaid: {
         title: "Mermaid Scalemail",
+        description: "All cooldowns are reduced by 2s. All loot and abilities with cooldowns start battles on a 8s cooldown.",
         tier: "S+",
         summary: "Highly contested item, however, if this is your first cdr and there isn't rabbitluck in the team, you are the best user after Ancient. Instantly puts primary at ogcd, e3 to 4s and works very nicely with the items you usually want to click",
         synergies: {
@@ -473,6 +485,7 @@ const items = {
 
     quartz: {
         title: "Quartz Shield",
+        description: "Your Defensive's cooldown becomes 2 seconds longer. All other cooldowns become 2 seconds shorter.",
         tier: "S+",
         summary: "Highly contested item, however, if this is your first cdr and there isn't rabbitluck in the team, you are the best user. Instantly puts primary at ogcd, e3 to 4s and works very nicely with the items you usually want to click. The downside is almost always irrelevant",
         synergies: {
@@ -514,6 +527,7 @@ const items = {
     },
     bloodflower: {
         title: "Bloodflower Brooch",
+        description: "All abilities deal 40 damage 2 times to the 2 closest enemies facing away from you.",
         tier: "S+",
         summary: "Very highly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible, along with an e3 buy at some point, or even a g4\n\n To be noted, summons are always backstabbed, spinning enemies (like Avy) are always backstabbed, and phase 2 of bosses is always backstabbed",
         synergies: {
@@ -577,6 +591,7 @@ const items = {
 
     divine_mirror: {
         title: "Divine Mirror",
+        description: " 	Every 10 times you use an ability, deal 500 damage to all enemies.",
         tier: "S",
         summary: "Very highly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible, along with an e3 buy at some point, or even a g4. \n To be noted, Divine Mirror hits all enemies, screenwide",
         synergies: {
@@ -639,6 +654,7 @@ const items = {
 
     thunderclap: {
         title: "Thunderclap Gloves",
+        description: "All abilities have a 20% chance of dealing 200 damage to all enemies when used.",
         tier: "S",
         summary: "Highly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible, along with an e3 buy at some point, or even a g4. \n To be noted, Thunderclap Glove hits all enemies, screenwide. This is S+ with Rabbitluck.",
         synergies: {
@@ -704,6 +720,7 @@ const items = {
     
     katana: {
         title: "Golden Katana",
+        description: "Your Primary and Secondary have a 5% chance to deal 100 damage 5 times to a large radius around your targeted enemy when used.",
         tier: "B",
         summary: "Not a very contested item since its ev is half of Sparrow Feather. Because of how luck works, this maxes out at 10% with any luck increase, so it's pretty bad without Rabbitluck, but S+ with. This is worth coping for, if there is a Dancer or a Hammermaid in the lobby, and sometimes Glittering Trumpet is in the same chest too.",
         synergies: {
@@ -757,6 +774,7 @@ const items = {
 
     sparrow: {
         title: "Sparrow Feather",
+        description: " 	Deals 50 damage to all enemies when your Primary or Secondary is used.",
         tier: "S",
         summary: "Very highly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better (for Primary + Secondary, peaking at around 0.4 average gcd/2.3 ability use per second without Windbite), while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible. \n To be noted, Feather hits all enemies, screenwide",
         synergies: {
@@ -815,6 +833,7 @@ const items = {
 
     chakram: {
         title: "Spinning Chakram",
+        description: "Every 3 times you use an ability, deal 80 damage twice to your left and right.",
         tier: "A",
         summary: "Fairly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible, along with an e3 buy at some point, or even a g4. \n To be noted, Chakram's range is tiny so you will have to be very close to the enemy to let it hit",
         synergies: {

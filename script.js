@@ -75,7 +75,7 @@ function showItem(id){
              alt="${item.title}">
 
         <h2>${item.title}</h2>
-
+        <blockquote>${item.description}</blockquote>
         <p>${item.summary}</p>
     `;
 

@@ -268,20 +268,20 @@ const items = {
         give: [
             {
                 character: "Sniper",
-                note: "Only at base though, it's fairly easy to get a Pyromancer Crown of Love that procs much faster than Sniper's"
+                note: "While it's not that difficult to get a Pyromancer Crown of Love that procs faster than Sniper's, you can miss entirely, while Sniper already uses it very well at base. With Rabbitluck g4, this is yours however."
             }
         ],
         contest: [
+                {
+                    character: "Spellsword",
+                    note: "s4 puts it on her very spammable special, making it very very strong, however you probably edge this out just because Spellsword only has s4 to activate it (in which case yours is active too). With s4 already in, this is always Spellsword's"
+                },
                 {
                     character: "Assassin",
                     note: "Goes on her Defensive at base, which can be spammed fairly well. Quick note though, Assassin's g4 can only be spammed once per second, while Pyromancer's g4 can be spammed every 0.7s"
                 },
         ],
         cope: [
-            {
-                character: "Spellsword",
-                note: "s4 puts it on her very spammable special, but in this case, you also have s4"
-            },
             {
                 character: "Defender",
                 note: "Has a decent cope in e4, or s4 o3"
@@ -362,7 +362,7 @@ const items = {
         give: [
             {
                 character: "Spellsword",
-                note: "Only at base, Rabbitluck g4 will make you much faster at proccing Blackhole"
+                note: "Rabbitluck g4 will make you faster at proccing Blackhole, but Spellsword's lategame already tends towards making Blackhole very spammable. Just a very strong item on her."
             }
         ],
         equal: [
@@ -894,6 +894,429 @@ const items = {
             }
         ]
     },
+
+    bolt_staff: {
+        title: "Bolt Staff",
+        tier: "A",
+        description: "Deals 150 damage to all enemies when you use your Special.",
+        summary: "This is decent on you, but you should probably give it to someone else as you have gameplans that will pivot out of making full use of it. Still very strong at base, and pretty good into area 1 Subterra Sanctum or Churchmouse Streets",
+        synergies: {
+            items: [
+                "Old Bonnet",
+                "O2",
+                "E2",
+                "O3"
+            ],
+            note: "o3 is so bad, Bolt Staff alone is not really worth buying that terrible gem. Maybe next to nothing into a bad Sanctum matchup. o2 + s3 is kind of cute with Bolt Staff, o2 + e3 also fairly strong"
+        },
+        give: [
+            {
+                character: "Spellsword",
+                note: "Spams her Special a lot at base without any downside, and her lategame tends towards Special spam anyway. Has 2 gem highrolls and is priority on Gemini, so this never really falls off on her. Is probably the best character to get this."
+            },
+            {
+                character: "Hammermaid",
+                note: "Spams special constantly, has g3, and is almost always the Bonnet priority, don't have to say much here"
+            },
+            {
+                character: "Sniper",
+                note: "Similar to Spellsword, but to a lesser degree"
+            },
+            {
+                character: "Dancer",
+                note: "Similar to Spellsword, but to a lesser degree"
+            }
+        ]
+    },
+    saltwater_staff: {
+        title: "Saltwater Staff",
+        tier: "B",
+        description: "Your Special grants Flash-Chr to nearby allies.",
+        summary: "This is alright on you, but you should most likely give it to someone else as you have gameplans that will pivot out of making full use of it. Crucially, (without o3) it never lands on your Special itself, so you're usually just buffing your team far more than yourself",
+        synergies: {
+            items: [
+                "O2",
+                "E2",
+                "O3"
+            ],
+            note: "o3 is so bad, Saltwater alone is not really worth buying that terrible gem unless you're content being a Flash Chr bot for your team. o2 + s3 is kind of cute with Bolt Staff, o2 + e3 also fairly strong"
+        },
+        give: [
+            {
+                character: "Spellsword",
+                note: "Spams her Special a lot at base without any downside, and her lategame tends towards Special spam anyway. Has 2 gem highrolls and is priority on Gemini, so this never really falls off on her. Is probably the best character to get this."
+            },
+            {
+                character: "Hammermaid",
+                note: "Spams special constantly, has g3, don't have to say much here"
+            },
+            {
+                character: "Sniper",
+                note: "Similar to Spellsword, but to a lesser degree"
+            },
+            {
+                character: "Dancer",
+                note: "Similar to Spellsword, but to a lesser degree"
+            }
+        ]
+    },
+
+    book_of_cheats: {
+        title: "Book of Cheats",
+        tier: "S",
+        description: "Your Special will have random, chaotic effects.",
+        summary: "Highly contested, very strong item that you should probably leave to someone else. This item is strong enough that you might want to pivot out of your general gameplan just to get a more spammy Special.",
+        synergies: {
+            items: [
+                "Old Bonnet",
+                "O2",
+                "E2",
+                "O3"
+            ],
+            note: "O3 is terrible, but Book of Cheats is one of the few items that make it worth it. o2 + s3 is kind of cute with Bolt Staff, o2 + e3 also fairly strong. The Bonnet synergy is me being funny, but two of the effects do get boosted by Bonnet (200 > 250 and 50x3 > 250x3) and one gets nerfed (400 > 250 to all enemies)"
+        },
+        give: [
+            {
+                character: "Spellsword",
+                note: "Spams her Special a lot at base without any downside, and her lategame tends towards Special spam anyway. Has 2 gem highrolls and is priority on Gemini, so this never really falls off on her. Also has a highroll with o2 because of the debuffs"
+            },
+            {
+                character: "Hammermaid",
+                note: "Spams special constantly, has g3, don't have to say much here"
+            },
+            {
+                character: "Sniper",
+                note: "Similar to Spellsword, but also has an additional boost in the debuffs being very strong on her due to o2 and s2."
+            },
+            {
+                character: "Wizard",
+                note: "Spams her Special a fair amount at base and has multiple strong highrolls to use Cheats very effectively. Even the classic g2 e3 is fairly fast at actually specialling and still very much likes the buffs, and that's usually the most irrelevance Cheats will fall into"
+            },
+        ],
+        similar: [
+            {
+                character: "Defender",
+                note: "You play more Specials than her at base, but she does have multiple highrolls that will make her spam it out very very fast and it never really gets irrelevant on her. Also opens the buy of a gem that's next to unpickable otherwise"
+            },
+            {
+                character: "Dancer",
+                note: "Similar to Spellsword, but to a lesser degree"
+            }
+        ]
+    },
+    clockwork_tome: {
+        title: "Clockwork Tome",
+        description: "Your Special has a 50% chance of giving you (8 seconds of) Haste",
+        tier: "A",
+        summary: "You really really like gcd reduction, but so do most characters, and the movement speed up isn't something you care about as much as others. Haste is highly contested, but Haste that requires you to spam Special should probably go on someone else.\n\nTo be noted, while Timespace set Haste stacks with random gen item Haste (like Book of Cheats) and character ability Haste (like Defender o4), it does not stack with other Timespace set Hastes (like Timewarp Wand) and only refreshes the timer",
+        synergies: {
+            items: [
+                "O2",
+                "E2",
+                "Usagi Kamen",
+                "Colorful Earrings",
+                "Desert Earrings",
+                "Sacred Bow",
+                "Shrinemaiden's Kosode"
+            ],
+            note: "o2 + e3 is fast enough for Clockwork Tome to have very good uptime on Haste"    
+        },
+        give: [
+            {
+                character: "Defender",
+                note: "Really likes Haste for both the gcd reduction and the speed up. Defender is extremely gcd locked and Tome will never fall off on her as she will always have Special plays as a part of her gameplan"
+            },
+            {
+                character: "Dancer",
+                note: "Really likes Haste, for every reason: the gcd reduction, the speed up and the fact it's a buff. Tome also being a % proc item is something Dancer likes for similar reasons as you. She spams a lot of Specials at base and never really pivots out of it"
+            },
+            {
+                character: "Wizard",
+                note: "Likes Haste a lot, and Tome has pretty much perfect uptime on her, especially on the runs that need Tome the most, often on something like o4 e3"
+            },
+            {
+                character: "Spellsword",
+                note: "Likes Haste, and just always has perfect uptime on it"
+            }
+
+        ]
+    },
+
+    shinsoku: {
+        title: "Shinsoku Katana",
+        description: "Your Primary's GCD has a 50% chance to be 0.8s instead of its normal amount.",
+        tier: "why",
+        summary: "i mean... do i really need to write about this? The % doesn't even proc for % chance item purposes either, nor does it have any \"disabled item\" uses so this is literally useless in every single way",
+
+    },
+
+    occult: {
+        title: "Occult Dagger",
+        description: "Your Secondary is 80% more powerful. 5s of cooldown is added to your Secondary.",
+        tier: "don't do this",
+        summary: "o2 does not work on itself don't try it. like technically there's the -5s cdr where occult is completely free but like i trust you will know to click it then",
+    },
+
+    ghost_spear: {
+        title: "Ghost Spear",
+        description: "Your Primary now only deals 10 damage, and applies (325) Ghostflame",
+        tier: "niche",
+        synergies:{
+        items: [
+                "Old Bonnet",
+                "Darkglass Spear",
+                "Witch's Cloak",
+                "Venom Hood",
+                "E2",
+                "E1"
+            ],
+            note: "Ghostflame is affected by global % damage increase and buffs, so both E2's Abyssal Flame and E1 work on it. Darkglass Spear and Old Bonnet override the 10 damage."
+        },
+        summary: "Obvious usecase would be after Darkglass or Old Bonnet, where this is just free no downside +108~ dps. Otherwise this is ok maybe by like last chest if you have somehow managed to not find a single Primary item, or gem, or cdr in the whole game, since it does increase your Primary dps from 57~ to 111~. But I've seen way too many Pyromancers click this at random ass chest 1, slight dps increase for completely shooting your lategame. don't do that.",
+    },
+
+    midsummer: {
+        title: "Midsummer Dress",
+        description: "Your max HP is increased by 1. Ability or loot effects that temporarily slow your movement no longer affect you. Slightly increases movement speed.",
+        tier: "Unrankable (qol and other misc)",
+        synergies:{
+            items: [
+                "Fairy Spear",
+                "R1"
+            ],
+            note: "Dress cancels all slowdowns, this does include Fairy Spear. R1 does slow you down to 40% of your normal speed, so it's not nothing, but like come on."
+        },
+
+        summary: "i cannot believe i'm writing a separate note for this but don't take it unless no one has. I've had enough runs as Wizard or Defender with a Pyromancer begging me for Dress, when Pyromancer's slowdown is negligible compared to theirs. \n\nYour slow is negligible outside a spammable r1 (which is STILL better than the real slow characters), so it's way better to form good habits by just getting used to it\n\n Of course, if no one has clicked it and there's nothing to take, it's good, 1 max hp pretty good too.",
+    },
+
+    timewarp_wand: {
+        title: "Timewarp Wand",
+        description: "Your Secondary has a 40% chance of giving you (5 seconds of) Haste",
+        tier: "S",
+        summary: "Highly contested item as Haste is loved by almost the entire cast. However, you are almost always the priority on Wand, between gcd reduction being extremely valuable on you, the % chance being valuable on you and making Sacred Bow easier to pick than just \"generic cooldown item\" and you having permanent uptime on this for the full run.\n\nTo be noted, while Timespace set Haste stacks with random gen item Haste (like Book of Cheats) and character ability Haste (like Defender o4), it does not stack with other Timespace set Hastes (like Timewarp Wand) and only refreshes the timer",
+        synergies: {
+            items: [
+                "Windbite Dagger",
+                "Altair Dagger",
+                "Usagi Kamen",
+                "Colorful Earrings",
+                "Desert Earrings",
+                "Sacred Bow",
+                "Shrinemaiden's Kosode"
+            ],
+            note: "Every secondary gem is better with Haste, so no point listing them"    
+        },
+        contest: [
+            {
+                character: "Defender",
+                note: "Really likes Haste for both the gcd reduction and the speed up. Defender is extremely gcd locked and Wand will never fall off on her as she will always have Secondary plays as a part of her gameplan"
+            },
+            {
+                character: "Dancer",
+                note: "Really likes Haste, for every reason: the gcd reduction, the speed up and the fact it's a buff. Wand also being a % proc item is something Dancer likes for similar reasons as you."
+            },
+            {
+                character: "Wizard",
+                note: "Likes Haste a lot, and Wand has very good uptime on her. Not as good of a user as Defender, Dancer and you, but likes it a lot nonetheless. She can also function as a % user, and usually gets first priority on buff items like Desert Earrings and Sacred Bow anyway."
+            },
+
+        ]
+    },
+    usagi_kamen: {
+        title: "Usagi Kamen",
+        description: "When a % chance succeeds, gain a random buff for 5s.",
+        tier: "S+",
+        summary: "Best of the items that proc on % chance activation. While it's not that insane at base, and can make you not insta click e3 on sight or have to click some terrible gems like g2, its payoff is completely bonkers. Buffs are multiplicative with % boost, so having 13890123 buffs is pretty good I think. I'm not going to list every character, but pretty much everyone has some access to % in their gems more or less, even if it's something as bad as Heavyblade g4, and everyone can soak up % items to some extent. You just want that to be you.",
+        synergies: {
+            items: [
+                "Desert Earrings",
+                "Sacred Bow",
+                "Shrinemaiden's Kosode",
+                "S2",
+                "O2",
+                "G2",
+                "S1"
+            ],
+            note: "While I do say it makes you not insta click e3 on sight, you might want to still do this, but it does come with the risk of you never seeing another % item or gem again, and then you've broken a very strong item. It's not that huge of an antisynergy, the chance you never see another % item is pretty low, but it is something to keep in mind. \n\nConversely, you might not have to be forced to buy something wretched like g2 just to activate Kamen, where g2 is a pretty good activator, but the gem really goes against what you usually want to be doing. G1 is technically an activator, but going from 50% to 60% is just not worth it, compared to being able to roll 50% twice for S1"    
+        },
+        similar: [
+            {
+                character: "Dancer",
+                note: "Also starts with % at base, has multiple gems with more % on them (and has the r2 Usagi highroll) and Usagi will usually never fall off on her. The reason I think you should still take Usagi is that it's better for 1 character to soak up all the % based items, and you want this to be you instead of Dancer"
+            },
+            {
+                character: "Wizard",
+                note: "People call me a coper for putting Wizard here, but it's because they straight up forget how the kit works. She starts with 30% on a spammable skill!!! And she has access to a 60% uptime innate Rabbitluck!!! All the snapshot buffs go on the charged Special (which is bigger than yours, on a character who wants to build a nuke Special), both on base kit and with g2. All three of her abilities's base numbers are bigger than yours, so buffs work nicer. Once again, the only reason you should be taking it, is because you want % based items to be on you."
+            }
+        ],
+    },
+    curse_talon: {
+        title: "Curse Talon",
+        description: "Your Secondary applies Curse",
+        tier: "someone should take these (support)",
+        summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
+        synergies: {
+            items: [
+                "Artist Smock", 
+                "Painter's Beret"
+            ],
+            note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
+        },
+    },
+    raven_grimoire: {
+        title: "Raven Grimoire",
+        description: "Your Special applies Curse",
+        tier: "someone should take these (support)",
+        summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
+        synergies: {
+            items: [
+                "Artist Smock", 
+                "Painter's Beret"
+            ],
+            note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
+        }
+    },
+    blackwing: {
+        title: "Blackwing Staff",
+        description: "Your Primary applies Curse",
+        tier: "someone should take these (support)",
+        summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
+        synergies: {
+            items: [
+                "Artist Smock", 
+                "Painter's Beret"
+            ],
+            note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
+        }
+    },
+    opal_necklace: {
+        title: "Opal Necklace",
+        description: "Your Defensive applies Curse",
+        tier: "someone should take these (support)",
+        summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
+        synergies: {
+            items: [
+                "Artist Smock", 
+                "Painter's Beret"
+            ],
+            note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
+        }
+    },
+    eternity_flute: {
+        title: "Eternity Flute",
+        description: "Every 12s, grants Haste to all allies",
+        tier: "someone should take these (support)",
+        summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide Haste is very strong (Your Sniper player might not like it, but you can probably just tell them to suck it up because Haste is very strong on most other players). To be noted, while Timespace set Haste stacks with random gen item Haste (like Book of Cheats) and character ability Haste (like Defender o4), it does not stack with other Timespace set Hastes (like Timewarp Wand) and only refreshes the timer",
+        synergies: {
+            items: [
+                "O2",
+                "Sacred Bow",
+                "Desert Earrings",
+                "Shrinemaiden Kosode"
+            ],
+            note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain."
+        }
+    },
+
+    metronome: {
+        title: "Metronome Boots",
+        description: "Your GCDs become 1.1s. Also moderately increases movement speed.",
+        tier: "this exists",
+        summary: "gcd reduction is good, but the -0.3 on your Special and -0.1 is not worth that much to you, nor do you have any gems or must have items that increase your gcd. Will override Windbite, so you gain almost nothing to potentially lose your single strongest item. On the other hand, the characters who do pick Metronome absolutely love the item",
+        synergies: {
+            items: [
+                "Pocketwatch",
+                "Winter Hat",
+                "Twinstar Earrings",
+                "Tough Gauntlets",
+                "Mountain Staff",
+                "Ruins Sword"
+            ],
+            note: "I list Mountain Staff as a synergy, but you aren't ever clicking Mountain Staff outside already having E3, in which case Boots is useless. Metronome Boots overrides everything except Berserk and Quickdraw (and technically Shinsoku Katana but like... why are you clicking that)"
+        }
+    },
+
+    timemage: {
+        title: "Timemage Cap",
+        description: "Cooldowns less than or equal to 10s become 5s",
+        tier: "niche",
+        summary: "The characters who do pick Timemage absolutely love the item, so just leave it to them unless it's pretty obviously good on you",
+        synergies: {
+            items: [
+                "O2",
+                "E2",
+                "E3",
+                "Firescale Corset",
+                "Quartz Shield",
+                "Sacred Bow",
+                "Starry Cloak",
+            ],
+            note: "I'm not going to list every 5-10s cd item, you get the idea. To be noted, if your Primary (or any cd) is already at 0s due to other cdr (like Corset), it will stay at 0s and not go to 5s. If you deactivate Corset, it will instantly go back to 5s though."
+        }
+    },
+
+    gemini: {
+        title: "Gemini Necklace",
+        description: "Your Special and Defensive have a 30% chance of instantly resetting when used.",
+        tier: "niche",
+        summary: "This is pretty terrible on you, your base Special is just not worth playing uncharged, and your only big Special gem is non resettable. Most characters use this decent to amazingly so just leave it to them. That being said, with Rabbitluck, this acts like a discount g4 while you can also add other defensive's effects",
+        synergies: {
+            items: [
+                "O4",
+                "R4",
+                "Usagi Kamen",
+                "Mimick Rabbitfoot"
+            ],
+            note: "I'm not listing out more luck items, you can use your brain. (With rabbitluck or luck boosting items) R4 very strong, O4 also decent. Same synergies as g4 apply"
+        }
+    },
+
+    chrome_shield: {
+        title: "Chrome Shield",
+        description: "Using your Defensive will grant you (8 seconds of) Haste",
+        tier: "S",
+        summary: "Highly contested item as Haste is loved by almost the entire cast. You are always the priority if you have Rabbitluck G4, otherwise you might want to leave it for better users. To be noted, while Timespace set Haste stacks with random gen item Haste (like Book of Cheats) and character ability Haste (like Defender o4), it does not stack with other Timespace set Hastes (like Timewarp Wand) and only refreshes the timer",
+        synergies: {
+            items: [
+                "G4",
+                "E4",
+                "O2",
+                "Desert Earrings",
+                "Sacred Bow",
+                "Shrinemaiden's Kosode"
+            ],
+            note: "Every secondary gem is better with Haste, but O2 gets a special shoutout for making it faster for you to recast your Defensive. "    
+        },
+        give: [
+            {
+                character: "Assassin",
+                note: "Really likes Haste, and will pretty much always have full uptime on this. Also has high priority on buff based items"
+            },
+            {
+                character: "Wizard",
+                note: "Likes Haste a lot, and will have nearly full uptime on this. Also has high priority on buff based items"
+            },
+
+
+        ],
+        contest: [
+            {
+                character: "Defender",
+                note: "Really likes Haste for both the gcd reduction and the speed up. She also has 2 gems she likes to buy anyway that make it nearly perma uptime on her, and another that lets her have 2 Hastes at the same time"
+            },
+            {
+                character: "Dancer",
+                note: "Really likes Haste, for every reason: the gcd reduction, the speed up and the fact it's a buff. She also has 2 gems she likes to buy anyway that make it nearly perma uptime on her, and another that lets her have 2 Hastes at the same time"
+            },
+
+
+        ]
+    },
+
+
+
+
 
 
 

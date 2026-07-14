@@ -128,7 +128,7 @@ window.onload = () => {
     showItem(first);
 
     const root = document.getElementById("tierlist");
-    const tiers = ["Windbite", "S+", "S", "A", "B", "C", "D"];
+    const tiers = ["W for Windbite", "S+", "S", "A", "someone should take these (support)", "unrankable (qol and other misc)", "generic item with some payoff", "this exists", "niche", "don't do this", "why"];
 
     for (const tier of tiers){
         const tierItems = Object.entries(items)
@@ -141,7 +141,7 @@ window.onload = () => {
         section.className = "tier";
 
         const heading = document.createElement("h2");
-        heading.textContent = `${tier} Tier`;
+        heading.textContent = `${tier}`;
 
         section.appendChild(heading);
 

@@ -1,7 +1,7 @@
 const items = {
     windbite: {
         title: "Windbite Dagger",
-        tier: "Windbite",
+        tier: "W for Windbite",
         description: "Your Secondary's GCD becomes 0.5s, but its damage is reduced by 60%",
         summary: "You as a character were made for this item. Pyromancer's secondary gems, even s2, don't care about the damage as much as the action of being cast",
         synergies: {

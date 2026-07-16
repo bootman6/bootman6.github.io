@@ -183,7 +183,7 @@ const assets = {
     "Oni Staff": "images/items/Oni-Staff.png",
     "Opal Necklace": "images/items/Opal-Necklace.png",
     "Ornamental Bell": "images/items/Ornamental-Bell.png",
-    "Painters Beret": "images/items/Painters-Beret.png",
+    "Painter's Beret": "images/items/Painters-Beret.png",
     "Pajama Hat": "images/items/Pajama-Hat.png",
     "Palette Shield": "images/items/Palette-Shield.png",
     "Performers Shoes": "images/items/Performers-Shoes.png",

@@ -10,9 +10,11 @@ const items = {
                 "G2",
                 "O2",
                 "E2",
-                "Haunted Gloves"
+                "Haunted Gloves",
+                "Twinstar Earrings",
+                "Ruins Sword"
             ],
-            note: "Makes every single secondary gem much much stronger. The bad secondary gems go from nearly unpickable to very strong, and the strong ones become run winningly strong."
+            note: "It's not immediately obvious just how much Windbite as an item opens up, but you can list almost everything as a synergy with Pyromancer Windbite due to the way it interacts with the character's secondary gems. Makes every single secondary gem much much stronger. The bad secondary gems go from nearly unpickable to very strong, and the strong ones become run winningly strong.\n To be noted, Metronome Boots and Berserk are the only things in this game that will override Windbite, every other gcd change including Haste doesn't affect it. Quickdraw \"overrides\" it, but I mean, both are 0.5s, the worst is just that the Quickdraw gets wasted."
         },
         contest: [
             {
@@ -1046,7 +1048,7 @@ const items = {
         title: "Shinsoku Katana",
         description: "Your Primary's GCD has a 50% chance to be 0.8s instead of its normal amount.",
         tier: "why",
-        summary: "i mean... do i really need to write about this? The % doesn't even proc for % chance item purposes either, nor does it have any \"disabled item\" uses so this is literally useless in every single way",
+        summary: "i mean... do i really need to write about this? The % doesn't even proc for % chance item purposes either, nor does it have any \"disabled item\" uses so this is literally useless in every single way. Just skip it so you can say you won with 5 items",
 
     },
 
@@ -1055,6 +1057,13 @@ const items = {
         description: "Your Secondary is 80% more powerful. 5s of cooldown is added to your Secondary.",
         tier: "don't do this",
         summary: "o2 does not work on itself don't try it. like technically there's the -5s cdr where occult is completely free but like i trust you will know to click it then",
+    },
+
+    lancer: {
+        title: "Lancer Gauntlets",
+        description: "All damage is increased by 30%. Your Primary and Secondary gain cooldowns of 2s.",
+        tier: "niche",
+        summary: "o2 does not work on itself don't try it. like technically there's the -2s cdr where Gauntlet is completely free but like i trust you will know to click it then. All damage does mean literally all damage, including loot and debuffs (INCLUDING bleed)",
     },
 
     ghost_spear: {
@@ -1213,7 +1222,7 @@ const items = {
                 "O2",
                 "Sacred Bow",
                 "Desert Earrings",
-                "Shrinemaiden Kosode"
+                "Shrinemaiden's Kosode"
             ],
             note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain."
         }
@@ -1229,7 +1238,7 @@ const items = {
                 "Pocketwatch",
                 "Winter Hat",
                 "Twinstar Earrings",
-                "Tough Gauntlets",
+                "Tough Gauntlet",
                 "Mountain Staff",
                 "Ruins Sword"
             ],
@@ -1313,6 +1322,461 @@ const items = {
 
         ]
     },
+
+    hawkfeather: {
+        title: "Hawkfeather Fan",
+        description: "Reduces your Special's cooldown by 2s.",
+        tier: "this exists",
+        summary: "Useless outside E3, like I would rather not have it on S3. It's strong on E3 though",
+        synergies: {
+            items: [
+                "E3"
+            ],
+            note: "4s E3 does put it in spammable range for E2 purposes, and is of course stronger with more cdr"    
+        },
+    },
+
+    pidgeon_bow: {
+        title: "Pidgeon Bow",
+        description: "Every 3s, fires a projectile at your targeted enemy that deals 70 damage.",
+        tier: "B",
+        summary: "Pretty unassuming item, but it's just so nice. 1s cd with e2, 1.8s~ with o2, works very nicely with things you want to click anyway like Lion Charm or cdr",
+        synergies: {
+            items: [
+                "E2",
+                "O2",
+                "Old Bonnet",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Firescale Corset",
+                "Mermaid Scalemail",
+                "Dark Wings",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Comforting Coat",
+                "Lion Charm",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies, just a cute item"
+        },
+    },
+
+    eaglewing_charm: {
+        title: "Eaglewing Charm",
+        description: "All your abilities deal 20 more damage. Significantly increases movement speed.",
+        tier: "this exists",
+        summary: "not much to say this is just ok, you don't actually hit that much with your abilities. also unlike bleed, doesn't scale with anything really",
+        synergies: {
+            items: [
+                "E1",
+                "S1",
+                "S2",
+                "S3"
+            ],
+            note: ""
+        },
+    },
+
+    winged_cap: {
+        title: "Winged Cap",
+        description: "Grants a brief speed boost when your Secondary is used. Moderately increases movement speed.",
+        tier: "this exists",
+        summary: "not much to say. you go faster for movement items I guess",
+        synergies: {
+            items: [
+                "Cloud Guard",
+                "Crane Katana",
+                "Falconfeather Dagger",
+                "Tornado Staff",
+                "Hermes Bow",
+                "Talon Charm"
+            ],
+            note: "Crane Katana, Hermes Bow and Talon Charm are actually pretty nice dps items you want to take anyway so I guess there's that. Cloud Guard procs roughly in 3/4th the usual time of moving"
+        },
+    },
+
+    thief_coat: {
+        title: "Thief's Coat",
+        description: "Every 10s, Gain Vanish and gain a brief speed boost when you use your Special. Moderately increases movement speed.",
+        tier: "unrankable (qol and other misc)",
+        summary: "pretty nothing for dps, but very strong for survival. Unlike most characters with an easily accessible Special, your usual builds means you don't have that much damage tied to your Special, so if you predict an upcoming mech is particularly suspicious due to corpses or something, you can hold onto your Special for an extra iframe",
+        synergies: {
+            items: [
+                "Timemage Cap",
+                "O2"
+            ],
+            note: "technically s4 is a synergy as it means you can Special into Primary into another attack to have the +30% on the second attack too, but like you aren't ever using Coat for its dps. Vanish does increase ALL damage dealt while you're vanished without consuming it, including loot, debuffs (bleed too) and r4, so there's that"
+        },
+    },
+
+    sleeping_greatbow: {
+        title: "Sleeping Greatbow",
+        description: "Every 6s, fires a slow-moving projectile at your targeted enemy that deals 200 damage.",
+        tier: "B",
+        summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. Cdr doubly good as it puts it into E2 spammable range",
+        synergies: {
+            items: [
+                "E2",
+                "O2",
+                "Old Bonnet",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Firescale Corset",
+                "Mermaid Scalemail",
+                "Dark Wings",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Comforting Coat",
+                "Lion Charm",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies just like Pidgeon Bow. It can miss if the enemy moves when it has been fired, they weren't kidding about it being a slow moving projectile"
+        },
+    },
+
+    crescentmoon_dagger: {
+        title: "Crescentmoon Dagger",
+        description: "Every 10s, your Secondary will deal an additional 400 damage on hit.",
+        tier: "B",
+        summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. This isn't aoe even if your Secondary hits multiple targets, and just acts as single target 400 damage.",
+        synergies: {
+            items: [
+                "O2",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Firescale Corset",
+                "Mermaid Scalemail",
+                "Dark Wings",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Comforting Coat",
+                "Lion Charm",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies just like Pidgeon Bow."
+        },
+    },
+
+    moon_pendant: {
+        title: "Moon Pendant",
+        description: "Every 12s, using your Special will deal 400 damage to enemies in a moderate radius around you.",
+        tier: "B",
+        summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. You do want to be in range to press this, but this radius is pretty big, and in aoe fights, any position where your Special hits will probably have this item hit everything too",
+        synergies: {
+            items: [
+                "O2",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Firescale Corset",
+                "Mermaid Scalemail",
+                "Dark Wings",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Comforting Coat",
+                "Lion Charm",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies just like Pidgeon Bow."
+        },
+    },
+
+    nightstar_grimoire: {
+        title: "Nightstar Grimoire",
+        description: "Every 25s, deal 900 damage to all enemies",
+        tier: "B",
+        summary: "This thing has terrible base dps and almost no one wants to click this. Good thing you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod",
+        synergies: {
+            items: [
+                "O2",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "Headlamp is not usually that insane on you, but items like Nightstar make it insane. o2 Headlamp alone puts Grimoire at around 11s~ cd. Another major reason you might click this is to see Obsidian Rod and have it instantly +250."
+        },
+    },
+
+    pajama_hat: {
+        title: "Pajama Hat",
+        description: "Defensive and loot cooldowns are shortened by 2s.",
+        tier: "A",
+        summary: "Pretty unassuming item, but the -2cd on loot puts a lot of loot into E2 spammable range, and just generally having a lower cd makes o2 way more effective. This also has the additional bonus of not being contested almost at all, other than exactly Ancient",
+        synergies: {
+            items: [
+                "O2",
+                "E2"
+
+            ],
+            note: "I'm not going to list out every item with a cd, I trust you to figure it out"
+        },
+        similar: [
+            {
+                character: "Ancient",
+                note: "While you love the \"-2cd on loot\" part of this text, Ancient loves the \"-2cd on Defensive\" part. Ancient mostly takes cdr just for her Defensive, and this directly affects that. A 2s E4 is just obscene on Ancient and a 4s S4 is pretty strong, however outside that, you will have the stronger effect."
+            }
+        ]
+    },
+
+    lullaby_harp: {
+        title: "Lullaby Harp",
+        description: "Every 10s, resets Defensive cooldowns for you and all allies.",
+        tier: "B",
+        summary: "As an inherently selfish character, you probably don't want to waste an item slot on a support item, however, you are one of the best characters to pick this as you're usually equipped with all the lobby's cdr and have access to o2. Being able to see the timer tick in your hotbar to know when to throw out your Defensive for dps is another good bonus",
+        synergies: {
+            items: [
+                "O2",
+                "R4",
+                "O4",
+                "S4",
+                "Timemage Cap",
+                "Mermaid Scalemail",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Caver's Cloak",
+                "Sharpedged Shield"
+            ],
+            note: "technically Firescale Corset is also a synergy but you can guess the obvious problem with that for yourself. I'm also not going to list out every Defensive triggered item, but you can use your brain"
+        },
+    },
+
+    stuffed_rabbit: {
+        title: "Stuffed Rabbit",
+        description: "Increases Special damage by 20%. Every 12s, using your Special will grant you invulnerability for 3s. Starts battle on cooldown.",
+        tier: "unrankable (qol and other misc)",
+        summary: "it's eh for dps, but very strong for survival. Unlike most characters with an easily accessible Special, your usual builds means you don't have that much damage tied to your Special, so if you predict an upcoming mech is particularly suspicious due to corpses or something, you can hold onto your Special for an extra iframe",
+        synergies: {
+            items: [
+                "O2",
+                "Firescale Corset",
+                "Greysteel Shield",
+                "Butterfly Hairpin",
+                "Maid Outfit",
+                "Storm Petticoat",
+                "Caver's Cloak",
+                "Polar Coat"
+
+            ],
+            note: "I'm not going to list every cdr item, I believe in you to figure them out"
+        },
+    },
+
+    nightingale_gown: {
+        title: "Nightingale Gown",
+        description: "Every 15s, Omegacharge your Special.",
+        tier: "this exists",
+        summary: "Cute with o2 e3, but like just leave it to other classes, who want access to Omegacharge infinitely more than you do, you and Wizard are the only characters with access to innate Omegacharge on your Special in the first place",
+        synergies: {
+            items: [
+                "O2",
+                "E3",
+                "Meteor Staff",
+                "Mountain Staff",
+                "Obsidian Rod"
+
+            ],
+            note: "I'm not going to list every cdr item, I believe in you to figure them out"
+        },
+    },
+
+    vampiric_dagger: {
+        title: "Vampiric Dagger",
+        description: "Your Secondary inflicts Bleed",
+        tier: "B",
+        summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n If you have something else to click, best leave Bleed to other characters, as having synergistic loot damage is more important to you than a damage amplifier",
+        synergies: {
+            item: [
+                "Venom Hood",
+                "Witch's Cloak",
+                "Darkcloud Necklace",
+                "E2",
+                "E1"
+            ],
+            note: "too many things, bleed good, but these are specifically the items other than generic buffs and % modifier that increase Bleed value. Bleed also has debuff synergy with Artist Smock or whatever, but again, too many synergies, Bleed good."
+        },
+    },
+
+    leech_staff: {
+        title: "Leech Staff",
+        description: "Your Primary inflicts Bleed",
+        tier: "B",
+        summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n If you have something else to click, best leave Bleed to other characters, as having synergistic loot damage is more important to you than a damage amplifier",
+        synergies: {
+            item: [
+                "Venom Hood",
+                "Witch's Cloak",
+                "Darkcloud Necklace",
+                "E2",
+                "E1"
+            ],
+            note: "too many things, bleed good, but these are specifically the items other than generic buffs and % modifier that increase Bleed value. Bleed also has debuff synergy with Artist Smock or whatever, but again, too many synergies, Bleed good."
+        },
+    },
+
+    bloody_bandage: {
+        title: "Bloody Bandage",
+        description: "Your Defensive inflicts Bleed",
+        tier: "B",
+        summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n If you have something else to click, best leave Bleed to other characters, as having synergistic loot damage is more important to you than a damage amplifier",
+        synergies: {
+            item: [
+                "Venom Hood",
+                "Witch's Cloak",
+                "Darkcloud Necklace",
+                "E2",
+                "E1"
+            ],
+            note: "too many things, bleed good, but these are specifically the items other than generic buffs and % modifier that increase Bleed value. Bleed also has debuff synergy with Artist Smock or whatever, but again, too many synergies, Bleed good."
+        },
+    },
+
+    bloodhound_greatsword: {
+        title: "Bloodhound Greatsword",
+        description: "Every 12s, slices the air around you dealing 380 damage and applying Bleed to nearby enemies.",
+        tier: "B",
+        summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n While most Bleed you can choose to leave to other characters, this one IS loot damage, so you prefer to click this over the other Bleed items",
+        synergies: {
+            item: [
+                "Venom Hood",
+                "Witch's Cloak",
+                "Darkcloud Necklace",
+                "E2",
+                "E1"
+            ],
+            note: "Too many things that synergise with Bleed, but these are specifically the items other than generic buffs and % modifier that increase Bleed value. Bleed also has debuff synergy with Artist Smock or whatever, but again, too many synergies, Bleed good. And then too many things that synergise with loot damage, I trust you to figure them out. \n\nTo be noted though, debuffs (other than Spellsword's Hexes) will not refresh, and you have to wait for the timer to end to reapply it, so while at base this item just reapplies itself, cdr/o2 might make the reapplication fucky"
+        },
+    },
+
+    reaper_cloak: {
+        title: "Reaper Cloak",
+        description: "Your Defensive additionally deals 100 damage 3 times to enemies facing away from you. Slightly increases movement speed.",
+        tier: "A",
+        summary: "Defensive spam, not much to say here. S+ and you just click this over everyone else if you have G4 with Rabbitluck. \n\nTo be noted, summons are always backstabbed, spinning enemies (like Avy) are always backstabbed, and phase 2 of bosses is always backstabbed.",
+        synergies: {
+            items: [
+                "Rabbitluck G4",
+                "O2",
+                "E4",
+                "G4",
+                "Kunoichi Hood",
+                "Shadow Bracelet"
+            ],
+            note: "While not as strong as Rabbitluck G4, even regular G4/E4 with your bread and butter S1/O2/E3 is still extremely fast at proccing this. A reminder that G4 depends on how fast you proc your other abilities, so of course the usual synergies that apply to making you a fast spammer, apply to Reaper Cloak.\n\n Technically Gemini Necklace is a synergy but... you're not clicking that item most of the time. All the usual loot synergies apply etc"
+        },
+        give: [
+            {
+                character: "Ancient",
+                note: "Her lategame is always based around having a low cd Defensive"
+            },
+
+            {
+                character: "Assassin",
+                note: "Has a very spammable Defensive"
+            },
+
+        ]
+    },
+
+    wolf_hood: {
+        title: "Wolf Hood",
+        description: "Every 6 seconds when you use your Primary, deal 250 damage to enemies facing away from you. Moderately increases movement speed.",
+        tier: "B",
+        summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. Cdr doubly good as it puts it into E2 spammable range",
+        synergies: {
+            items: [
+                "E2",
+                "O2",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Firescale Corset",
+                "Mermaid Scalemail",
+                "Dark Wings",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Comforting Coat",
+                "Lion Charm",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies just like Pidgeon Bow. \n\n To be noted, summons are always backstabbed, spinning enemies (like Avy) are always backstabbed, and phase 2 of bosses is always backstabbed"
+        },
+    },
+
+    blood_vial: {
+        title: "Blood Vial",
+        description: "At the start of each fight, inflict all enemies with Sap",
+        tier: "someone should take these (support)",
+        summary: "As an inherently selfish character, you probably don't want to waste an item slot on a support item, however, if you did end up clicking either of Venom Hood or Witch's Cloak or Darkcloud Necklace, probably click this, just because of how strong the boost is for your team. Unlike Bleed, the full value of Sap is on every player. Like Bleed, it scales off of global % and levels, and scales every other debuff too",
+        synergies: {
+            items: [
+                "E1",
+                "Venom Hood",
+                "Darkcloud Necklace",
+                "Witch's Cloak",
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Blood Vial counts as a \"disabled\" item for the purposes of Fanciful Book and Apple Plate. Sap will unfortunately only apply once and disable, so it's useless in Mell and Tassha"
+        },
+    },
+
+    black_wakizashi: {
+        title: "Black Wakizashi",
+        description: "Your Primary has a 30% chance of dealing an additional 3 blows, dealing 50 damage each, in a radius around your target enemy.",
+        tier: "A",
+        summary: "Your gameplan revolves around (i will fix this brb)",
+        synergies: {
+            items: [
+                "O2",
+                "E2",
+                "E1"
+            ],
+            note: ""
+        },
+    },
+
+
+
 
 
 

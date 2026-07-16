@@ -32,30 +32,36 @@ function renderPeople(title, list){
     return html;
 }
 
-function renderLinks(title, section){
-    if(!section || !section.items || section.items.length === 0)
+function renderLinks(title, section) {
+    if (!section)
         return "";
 
     let html = `
         <div class="section">
             <h3>${title}</h3>
-            <div class="icons">
     `;
 
-    for (const thing of section.items){
-        html += `
-            <div class="icon">
-                <img src="${asset(thing)}" alt="${thing}">
-                <span>${thing}</span>
-            </div>
-        `;
+    if (section.items && section.items.length > 0) {
+        html += `<div class="icons">`;
+
+        for (const thing of section.items) {
+            html += `
+                <div class="icon">
+                    <img src="${asset(thing)}" alt="${thing}">
+                    <span>${thing}</span>
+                </div>
+            `;
+        }
+
+        html += `</div>`;
     }
 
-    html += `
-            </div>
-            <p>${section.note}</p>
-        </div>
-    `;
+    if (section.note) {
+        html += `<p>${section.note}</p>`;
+    }
+
+    html += `</div>`;
+
     return html;
 }
 
@@ -128,7 +134,7 @@ window.onload = () => {
     showItem(first);
 
     const root = document.getElementById("tierlist");
-    const tiers = ["W for Windbite", "S+", "S", "A", "someone should take these (support)", "unrankable (qol and other misc)", "generic item with some payoff", "this exists", "niche", "don't do this", "why"];
+    const tiers = ["W for Windbite", "S+", "S", "A", "B", "someone should take these (support)", "unrankable (qol and other misc)", "this exists", "niche", "don't do this", "why"];
 
     for (const tier of tiers){
         const tierItems = Object.entries(items)

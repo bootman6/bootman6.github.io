@@ -8,7 +8,7 @@ const assets = {
     "Aquamarine Bracelet": "images/items/Aquamarine-Bracelet.png",
     "Artist Smock": "images/items/Artist-Smock.png",
     "Assassin": "images/characters/Assassin.png",
-    "Assassins Knife": "images/items/Assassins-Knife.png",
+    "Assassin's Knife": "images/items/Assassins-Knife.png",
     "Ballroom Gown": "images/items/Ballroom-Gown.png",
     "Battery Shield": "images/items/Battery-Shield.png",
     "Battlemaiden Armor": "images/items/Battlemaiden-Armor.png",

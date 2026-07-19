@@ -70,10 +70,10 @@ const items = {
             }
         ]
     },
-    
+
     giant_club: {
         title: "Giant Stone Club",
-        description: " 	Your Primary deals 70% more damage. Its GCD is increased by 0.6s. Your movement speed is also moderately reduced.",
+        description: "Your Primary deals 70% more damage. Its GCD is increased by 0.6s. Your movement speed is also moderately reduced.",
         tier: "S+",
         summary: "Your primary has 0gcd, and therefore completely negates the gcd downside of this. You're also a fast character at +1 movement speed and no slow other than Primary, so the -2 from \"moderately reduced\" doesn't matter much",
         synergies: {
@@ -86,19 +86,15 @@ const items = {
             ],
             note: "Being a buff, E2's Abyssal Flame will stack multiplicatively with Giant Stone Club, while E1 being a % increase, will stack additively"
         },
-        give: [
+        contest: [
             {
                 character: "Bruiser",
-                note: "Not that Bruiser uses this better, but Pyromancer can click a lot of other items too, while Bruiser item pool is extremely narrow"
-            }
-        ],
-        equal: [
+                note: "One of Bruiser's best items, unfortunately you are called Pyromancer and easily mog Bruiser on it. Might want to give it up out of pity, since she has a very narrow item pool, but don't get fooled by any Bruiser player into thinking it's better on her"
+            },
             {
                 character: "Hammermaid",
                 note: "Also has ways of cheating the downside, and is relevant to her for the whole game"
-            }
-        ],
-        contest: [
+            },
             {
                 character: "Heavyblade",
                 note: "big primary bwam"
@@ -108,17 +104,17 @@ const items = {
     obi_rod: {
         title: "Obsidian Rod",
         description: "Your Special's strength becomes the total cooldown time of all your abilities and loot, in seconds, multiplied by 10, divided by the times it hits your target (Maximum of 1000 total).",
-        tier: "A",
-        summary: "Unfortunately this item is positive at base on you (+40, +60 with charge) and scales fairly well. I personally do not like this item, because it forces you into a certain type of run, that runs counter to what you usually want to be doing, but it is pretty strong when it does work out, and can't really actively brick you",
+        tier: "S+",
+        summary: "Unfortunately this item is positive at base on you (+40, +60 with charge) and scales pretty well. I personally do not like this item, because it forces you into a certain type of run, that runs counter to what you usually want to be doing. That being said, it is very strong with enough cd, can't ever actively brick you, and does mean you aren't directly contesting most items anymore as you just click big cd items that are usually not that good",
         synergies: {
             items: [
                 "G2",
                 "G3",
                 "O3"
             ],
-            note: "I will not list out every cd item, you can use your brain. One of the only items that makes o3 pickable (but g3 is just better), and g2 pickable without Rabbitluck. G3 double dips on the Rod number, g2's omegacharge works on both numbers, and g2 also increases every cd by 3."
+            note: "I will not list out every cd item, you can use your brain. Click the biggest cd item every chest, the Rod of evil is strong enough to solo carry even when you have only support items for cd. One of the only items that makes o3 pickable (but g3 is just better in every way), and g2 pickable without Rabbitluck. G3 double dips on the Rod number, g2's omegacharge works on both numbers, and g2 also increases every cd by 3."
         },
-        give: [
+        similar: [
             {
                 character: "Spellsword",
                 note: "While you technically start off better than Spellsword with Rod, she has the ability to spam out her boosted special far faster, and it doesn't significantly change her decisions unlike you. She has a ridiculous highroll in r3, but s3 and g3 are fairly good payoffs too"
@@ -143,7 +139,7 @@ const items = {
         title: "Timespace Dagger",
         description: "Your Secondary's strength becomes your Special and Defensive's cooldown added together, multiplied by 10, divided by the times your Secondary hits your target. (Maximum of 500 total).",
         tier: "S",
-        summary: "Extremely strong at base, is a +170 gain on your most spammable ability, and takes a LOT of cdr to be negative. To put into perspective how ridiculous Timespace is, even buying E3 and having Firescale Corset active is still +50. If you already have Windbite, you can try to give Timespace up to someone else, but Timespace is still good. Even when you don't build around this, it boasts a huge early game dps increase",
+        summary: "Extremely strong at base, is a +170 gain on your most spammable ability, and takes a LOT of cdr to be negative. To put into perspective how ridiculous Timespace is, even buying E3 and having Firescale Corset active is still +50. If you already have Windbite, you can try to give Timespace up to someone else, but Timespace is still good. While this usually falls off by lategame without significant support, it boasts a huge early game dps increase, and honestly, early game dps carry is what your character does best, a big number in Shira/Witch isn't as important as being able to carry other characters' low early damage.",
         synergies: {
             items: [
                 "R3",
@@ -151,7 +147,7 @@ const items = {
                 "Nova Crown",
                 "Ruins Sword"
             ],
-            note: "S2 counts your strength to calculate the 3 additional hits, which means with base Timespace, S2 will do 135x5, not 54x5. Timespace s2, either with Ruins Sword or Windbite Dagger, is better than Special. \n Timespace with both Ruins and Windbite is a ridiculous 756 dps, and with s2 r3 a completely ridiculous 1568 dps, all before crits, levels and buffs." 
+            note: "S2 counts your strength to calculate the 3 additional hits, which means with base Timespace, S2 will do 135x5, not 54x5. Timespace s2, either with Ruins Sword or Windbite Dagger, is better than Special. \n Timespace with both Ruins and Windbite is a ridiculous 756 dps, and with s2 r3 a completely ridiculous 1568 dps, all before crits, levels and buffs."
         },
         equal: [
             {
@@ -169,7 +165,7 @@ const items = {
                 note: "Has a strong Timespace at base, and some very strong highrolls. While I would place Wiz in lower priority for a few Wizard related reasons, Wizard's s1 s2 Timespace is better than your s2 r3 Timespace for example, and has the strongest Timespace highrolls in the game"
             }
         ],
-        cope:[
+        cope: [
             {
                 character: "Sniper",
                 note: "Has a very mediocre Timespace at base, but her s2 Timespace is a fair bit better than yours, and she has access to supercharging it with a bit of tech"
@@ -188,8 +184,8 @@ const items = {
     darkglass: {
         title: "Darkglass Spear",
         description: "Your Primary's strength becomes your Special's cooldown, multiplied by 30, minus your Secondary's strength, divided by the times your Primary hits your target (Maximum of 500 total).",
-        tier: "S+",
-        summary: "Darkglass singlehandedly makes Primary your main source of damage. Completely ridiculous increase, at +170, and unlike Timespace, can be supercharged or omegacharged. Darkglass's base damage scales with every % damage boost and buffs that apply to your Primary, like Giant Stone Club and Flow Str, so both e1 and e2's buffs will apply to your Darkglass Primary. Far less contested than Timespace, and you are the true best user for it, so you can safely pick it and be right.",
+        tier: "Darkglass Spear",
+        summary: "Darkglass singlehandedly makes Primary your main source of damage. Completely ridiculous increase, at +170, and unlike Timespace, can be supercharged or omegacharged. Darkglass's base damage scales with every % damage boost and buffs that apply to your Primary, like Giant Stone Club and Flow Str, so both e1 and e2's buffs will apply to your Darkglass Primary. Far less contested than Timespace, and you are the true best user for it, so you can usually just blindly pick it and be right.",
         synergies: {
             items: [
                 "S1",
@@ -203,13 +199,11 @@ const items = {
             ],
             note: "You usually no longer have to press Special as soon as you get a Darkglass secondary gem."
         },
-        give: [
+        contest: [
             {
                 character: "Bruiser",
-                note: "Not that Bruiser uses this better, but Pyromancer can click a lot of other items too, while Bruiser item pool is extremely narrow"
-            }
-        ],
-        contest: [
+                note: "Bruiser's best item, unfortunately you are called Pyromancer and easily mog Bruiser on her best item. Might want to give it up out of pity since she has a very narrow item pool, but don't get fooled by any Bruiser player into thinking it's better on her"
+            },
             {
                 character: "Dancer",
                 note: "Has a decent Darkglass at base, a very big highroll in E3 and a decent highroll in G1, but 2 of her 3 best primary gems dislike Darkglass"
@@ -233,7 +227,7 @@ const items = {
                 "Sparrow Feather",
                 "Bloodflower Brooch"
             ],
-            note: "Gloves will never reduce anything to 100, it only increases numbers below 100. This means it's never harmful except with Darkglass."    
+            note: "Gloves will never reduce anything to 100, it only increases numbers below 100. This means it's never harmful except with Darkglass."
         },
         give: [
             {
@@ -274,14 +268,14 @@ const items = {
             }
         ],
         contest: [
-                {
-                    character: "Spellsword",
-                    note: "s4 puts it on her very spammable special, making it very very strong, however you probably edge this out just because Spellsword only has s4 to activate it (in which case yours is active too). With s4 already in, this is always Spellsword's"
-                },
-                {
-                    character: "Assassin",
-                    note: "Goes on her Defensive at base, which can be spammed fairly well. Quick note though, Assassin's g4 can only be spammed once per second, while Pyromancer's g4 can be spammed every 0.7s"
-                },
+            {
+                character: "Spellsword",
+                note: "s4 puts it on her very spammable special, making it very very strong, however you probably edge this out just because Spellsword only has s4 to activate it (in which case yours is active too). With s4 already in, this is always Spellsword's"
+            },
+            {
+                character: "Assassin",
+                note: "Goes on her Defensive at base, which can be spammed fairly well. Quick note though, Assassin's g4 can only be spammed once per second, while Pyromancer's g4 can be spammed every 0.7s"
+            },
         ],
         cope: [
             {
@@ -357,9 +351,10 @@ const items = {
                 "O3",
                 "G4",
                 "O2",
-                "E2"
+                "E2",
+                "Vega Spear"
             ],
-            note: "One of the only items that makes o3 pickable (but r3 is just better anyway). O2 (and to a much lesser extent e2) synergises by resetting specials faster and lowering the cd of other 10s+ items. Also, as all buffs work on loot, E2's Abyssal Flame will work on this"
+            note: "ok I'm being funny about the Vega synergy, but I just had a run as of writing this, where Vega put Primary to exactly 10s into next item Blackhole into first shop r2 so I have to mention it. One of the only items that makes o3 pickable (but r3 is just better anyway). O2 (and to a much lesser extent e2) synergises by resetting specials faster and lowering the cd of other 10s+ items. Also, as all buffs work on loot, E2's Abyssal Flame will work on this"
         },
         give: [
             {
@@ -499,7 +494,7 @@ const items = {
                 "Lion Charm",
                 "Pidgeon Bow"
             ],
-            note: "Any cdr puts your Primary to ogcd limit, and puts E3 and a lot of items into \"spammable inside Abyssal Flame\" range. I won't list every small cd item, but you want to be clicking these anyway, and Corset lets these pop off"
+            note: "Any cdr puts your Primary to ogcd limit, and puts E3 and a lot of items into \"spammable inside Abyssal Flame\" range. I won't list every small cd item, but you want to be clicking these anyway, and Quartz lets these pop off"
         },
 
         contest: [
@@ -696,7 +691,7 @@ const items = {
                 character: "Defender",
                 note: "s2 + s3 is almost as good as Pyro's peak, while being a gameplan Defender likes to commit to, and s2 is a fairly strong gem Defender wants to buy anyway"
             },
-            
+
             {
                 character: "Hammermaid",
                 note: "While o2 will not work, s1 is very fast, and she also has other fast gcd outs, while also having innate access to Rabbitluck"
@@ -719,11 +714,11 @@ const items = {
             }
         ]
     },
-    
+
     katana: {
         title: "Golden Katana",
         description: "Your Primary and Secondary have a 5% chance to deal 100 damage 5 times to a large radius around your targeted enemy when used.",
-        tier: "B",
+        tier: "Rabbitluck cope",
         summary: "Not a very contested item since its ev is half of Sparrow Feather. Because of how luck works, this maxes out at 10% with any luck increase, so it's pretty bad without Rabbitluck, but S+ with. This is worth coping for, if there is a Dancer or a Hammermaid in the lobby, and sometimes Glittering Trumpet is in the same chest too.",
         synergies: {
             items: [
@@ -750,7 +745,7 @@ const items = {
                 character: "Defender",
                 note: "s2 + s3 is almost as good as Pyro's peak, while being a gameplan Defender likes to commit to, and s2 is a fairly strong gem Defender wants to buy anyway"
             },
-            
+
             {
                 character: "Hammermaid",
                 note: "While o2 will not work, s1 is very fast, and she also has other fast gcd outs, while also having innate access to Rabbitluck"
@@ -776,7 +771,7 @@ const items = {
 
     sparrow: {
         title: "Sparrow Feather",
-        description: " 	Deals 50 damage to all enemies when your Primary or Secondary is used.",
+        description: "Deals 50 damage to all enemies when your Primary or Secondary is used.",
         tier: "S",
         summary: "Very highly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better (for Primary + Secondary, peaking at around 0.4 average gcd/2.3 ability use per second without Windbite), while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible. \n To be noted, Feather hits all enemies, screenwide",
         synergies: {
@@ -813,7 +808,7 @@ const items = {
                 character: "Defender",
                 note: "s2 + s3 is almost as good as Pyro's peak, while being a gameplan Defender likes to commit to, and s2 is a fairly strong gem Defender wants to buy anyway"
             },
-            
+
             {
                 character: "Assassin",
                 note: "o2 s2 have fallen from grace, but these are still fairly fast gems. Not faster than you though."
@@ -932,7 +927,7 @@ const items = {
     },
     saltwater_staff: {
         title: "Saltwater Staff",
-        tier: "B",
+        tier: "someone should take these (support)",
         description: "Your Special grants Flash-Chr to nearby allies.",
         summary: "This is alright on you, but you should most likely give it to someone else as you have gameplans that will pivot out of making full use of it. Crucially, (without o3) it never lands on your Special itself, so you're usually just buffing your team far more than yourself",
         synergies: {
@@ -1021,7 +1016,7 @@ const items = {
                 "Sacred Bow",
                 "Shrinemaiden's Kosode"
             ],
-            note: "o2 + e3 is fast enough for Clockwork Tome to have very good uptime on Haste"    
+            note: "o2 + e3 is fast enough for Clockwork Tome to have very good uptime on Haste"
         },
         give: [
             {
@@ -1070,8 +1065,8 @@ const items = {
         title: "Ghost Spear",
         description: "Your Primary now only deals 10 damage, and applies (325) Ghostflame",
         tier: "niche",
-        synergies:{
-        items: [
+        synergies: {
+            items: [
                 "Old Bonnet",
                 "Darkglass Spear",
                 "Witch's Cloak",
@@ -1087,8 +1082,8 @@ const items = {
     midsummer: {
         title: "Midsummer Dress",
         description: "Your max HP is increased by 1. Ability or loot effects that temporarily slow your movement no longer affect you. Slightly increases movement speed.",
-        tier: "Unrankable (qol and other misc)",
-        synergies:{
+        tier: "unrankable (qol and other misc)",
+        synergies: {
             items: [
                 "Fairy Spear",
                 "R1"
@@ -1114,7 +1109,7 @@ const items = {
                 "Sacred Bow",
                 "Shrinemaiden's Kosode"
             ],
-            note: "Every secondary gem is better with Haste, so no point listing them"    
+            note: "Every secondary gem is better with Haste, so no point listing them"
         },
         contest: [
             {
@@ -1136,7 +1131,7 @@ const items = {
         title: "Usagi Kamen",
         description: "When a % chance succeeds, gain a random buff for 5s.",
         tier: "S+",
-        summary: "Best of the items that proc on % chance activation. While it's not that insane at base, and can make you not insta click e3 on sight or have to click some terrible gems like g2, its payoff is completely bonkers. Buffs are multiplicative with % boost, so having 13890123 buffs is pretty good I think. I'm not going to list every character, but pretty much everyone has some access to % in their gems more or less, even if it's something as bad as Heavyblade g4, and everyone can soak up % items to some extent. You just want that to be you.",
+        summary: "Best of the items that proc on % chance activation. While it's not that insane at base, and can make you not insta click e3 on sight or have to click some terrible gems like g2, its payoff is completely bonkers. Buffs are multiplicative with % boost, so having 13890123 buffs is pretty good I think. I'm not going to list every character, but pretty much everyone has some access to % in their gems more or less, even if it's something as bad as Defender g3, and everyone can soak up % items to some extent. You just want that to be you.",
         synergies: {
             items: [
                 "Desert Earrings",
@@ -1147,7 +1142,7 @@ const items = {
                 "G2",
                 "S1"
             ],
-            note: "While I do say it makes you not insta click e3 on sight, you might want to still do this, but it does come with the risk of you never seeing another % item or gem again, and then you've broken a very strong item. It's not that huge of an antisynergy, the chance you never see another % item is pretty low, but it is something to keep in mind. \n\nConversely, you might not have to be forced to buy something wretched like g2 just to activate Kamen, where g2 is a pretty good activator, but the gem really goes against what you usually want to be doing. G1 is technically an activator, but going from 50% to 60% is just not worth it, compared to being able to roll 50% twice for S1"    
+            note: "While I do say it makes you not insta click e3 on sight, you might want to still do this, but it does come with the risk of you never seeing another % item or gem again, and then you've broken a very strong item. It's not that huge of an antisynergy, the chance you never see another % item is pretty low, but it is something to keep in mind. \n\nConversely, you might not have to be forced to buy something wretched like g2 just to activate Kamen, where g2 is a pretty good activator, but the gem really goes against what you usually want to be doing. G1 is technically an activator, but going from 50% to 60% is just not worth it, compared to being able to roll 50% twice for S1"
         },
         similar: [
             {
@@ -1167,7 +1162,7 @@ const items = {
         summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
         synergies: {
             items: [
-                "Artist Smock", 
+                "Artist Smock",
                 "Painter's Beret"
             ],
             note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
@@ -1180,7 +1175,7 @@ const items = {
         summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
         synergies: {
             items: [
-                "Artist Smock", 
+                "Artist Smock",
                 "Painter's Beret"
             ],
             note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
@@ -1193,7 +1188,7 @@ const items = {
         summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
         synergies: {
             items: [
-                "Artist Smock", 
+                "Artist Smock",
                 "Painter's Beret"
             ],
             note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
@@ -1206,7 +1201,7 @@ const items = {
         summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide 10% is a lot, and the Curses stack on each other as they're all different icons",
         synergies: {
             items: [
-                "Artist Smock", 
+                "Artist Smock",
                 "Painter's Beret"
             ],
             note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain. Witch's Cloak and Venom Hood have no effect on Curse"
@@ -1295,7 +1290,7 @@ const items = {
                 "Sacred Bow",
                 "Shrinemaiden's Kosode"
             ],
-            note: "Every secondary gem is better with Haste, but O2 gets a special shoutout for making it faster for you to recast your Defensive. "    
+            note: "Every secondary gem is better with Haste, but O2 gets a special shoutout for making it faster for you to recast your Defensive. "
         },
         give: [
             {
@@ -1332,14 +1327,14 @@ const items = {
             items: [
                 "E3"
             ],
-            note: "4s E3 does put it in spammable range for E2 purposes, and is of course stronger with more cdr"    
+            note: "4s E3 does put it in spammable range for E2 purposes, and is of course stronger with more cdr"
         },
     },
 
     pidgeon_bow: {
         title: "Pidgeon Bow",
         description: "Every 3s, fires a projectile at your targeted enemy that deals 70 damage.",
-        tier: "B",
+        tier: "A- (o2 slop but good)",
         summary: "Pretty unassuming item, but it's just so nice. 1s cd with e2, 1.8s~ with o2, works very nicely with things you want to click anyway like Lion Charm or cdr",
         synergies: {
             items: [
@@ -1419,7 +1414,7 @@ const items = {
     sleeping_greatbow: {
         title: "Sleeping Greatbow",
         description: "Every 6s, fires a slow-moving projectile at your targeted enemy that deals 200 damage.",
-        tier: "B",
+        tier: "A- (o2 slop but good)",
         summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. Cdr doubly good as it puts it into E2 spammable range",
         synergies: {
             items: [
@@ -1451,7 +1446,7 @@ const items = {
     crescentmoon_dagger: {
         title: "Crescentmoon Dagger",
         description: "Every 10s, your Secondary will deal an additional 400 damage on hit.",
-        tier: "B",
+        tier: "A- (o2 slop but good)",
         summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. This isn't aoe even if your Secondary hits multiple targets, and just acts as single target 400 damage.",
         synergies: {
             items: [
@@ -1481,7 +1476,7 @@ const items = {
     moon_pendant: {
         title: "Moon Pendant",
         description: "Every 12s, using your Special will deal 400 damage to enemies in a moderate radius around you.",
-        tier: "B",
+        tier: "A- (o2 slop but good)",
         summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. You do want to be in range to press this, but this radius is pretty big, and in aoe fights, any position where your Special hits will probably have this item hit everything too",
         synergies: {
             items: [
@@ -1511,7 +1506,7 @@ const items = {
     nightstar_grimoire: {
         title: "Nightstar Grimoire",
         description: "Every 25s, deal 900 damage to all enemies",
-        tier: "B",
+        tier: "B (o2 slop but mid)",
         summary: "This thing has terrible base dps and almost no one wants to click this. Good thing you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod",
         synergies: {
             items: [
@@ -1555,7 +1550,7 @@ const items = {
     lullaby_harp: {
         title: "Lullaby Harp",
         description: "Every 10s, resets Defensive cooldowns for you and all allies.",
-        tier: "B",
+        tier: "A- (o2 slop but good)",
         summary: "As an inherently selfish character, you probably don't want to waste an item slot on a support item, however, you are one of the best characters to pick this as you're usually equipped with all the lobby's cdr and have access to o2. Being able to see the timer tick in your hotbar to know when to throw out your Defensive for dps is another good bonus",
         synergies: {
             items: [
@@ -1616,7 +1611,7 @@ const items = {
     vampiric_dagger: {
         title: "Vampiric Dagger",
         description: "Your Secondary inflicts Bleed",
-        tier: "B",
+        tier: "A-",
         summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n If you have something else to click, best leave Bleed to other characters, as having synergistic loot damage is more important to you than a damage amplifier",
         synergies: {
             item: [
@@ -1633,7 +1628,7 @@ const items = {
     leech_staff: {
         title: "Leech Staff",
         description: "Your Primary inflicts Bleed",
-        tier: "B",
+        tier: "A-",
         summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n If you have something else to click, best leave Bleed to other characters, as having synergistic loot damage is more important to you than a damage amplifier",
         synergies: {
             item: [
@@ -1650,7 +1645,7 @@ const items = {
     bloody_bandage: {
         title: "Bloody Bandage",
         description: "Your Defensive inflicts Bleed",
-        tier: "B",
+        tier: "A-",
         summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n If you have something else to click, best leave Bleed to other characters, as having synergistic loot damage is more important to you than a damage amplifier",
         synergies: {
             item: [
@@ -1667,7 +1662,7 @@ const items = {
     bloodhound_greatsword: {
         title: "Bloodhound Greatsword",
         description: "Every 12s, slices the air around you dealing 380 damage and applying Bleed to nearby enemies.",
-        tier: "B",
+        tier: "A- (o2 slop but good)",
         summary: "While you don't multihit much at base, most of your loot items will be dealing your damage for you, which usually come as a death by a thousand cuts. Something to be noted about Bleed is that even besides the explicit debuff synergies, it scales with levels, buffs (like Abyssal Flame) and global % modifiers (like E1), and will scale literally everything which includes loot and other debuffs. \n\n In a lobby, Bleed will have the full value on the holder, and (Bleed Value/Number of Players) on everyone else. This means Bleed is highly contested, as almost every character likes Bleed and wants to have the full Bleed value on themselves.\n\n While most Bleed you can choose to leave to other characters, this one IS loot damage, so you prefer to click this over the other Bleed items",
         synergies: {
             item: [
@@ -1684,7 +1679,7 @@ const items = {
     reaper_cloak: {
         title: "Reaper Cloak",
         description: "Your Defensive additionally deals 100 damage 3 times to enemies facing away from you. Slightly increases movement speed.",
-        tier: "A",
+        tier: "Rabbitluck cope",
         summary: "Defensive spam, not much to say here. S+ and you just click this over everyone else if you have G4 with Rabbitluck. \n\nTo be noted, summons are always backstabbed, spinning enemies (like Avy) are always backstabbed, and phase 2 of bosses is always backstabbed.",
         synergies: {
             items: [
@@ -1714,7 +1709,7 @@ const items = {
     wolf_hood: {
         title: "Wolf Hood",
         description: "Every 6 seconds when you use your Primary, deal 250 damage to enemies facing away from you. Moderately increases movement speed.",
-        tier: "B",
+        tier: "A- (o2 slop but good)",
         summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. Cdr doubly good as it puts it into E2 spammable range",
         synergies: {
             items: [
@@ -1763,17 +1758,237 @@ const items = {
     black_wakizashi: {
         title: "Black Wakizashi",
         description: "Your Primary has a 30% chance of dealing an additional 3 blows, dealing 50 damage each, in a radius around your target enemy.",
-        tier: "A",
-        summary: "Your gameplan revolves around (i will fix this brb)",
+        tier: "A-",
+        summary: "Your gameplan revolves around spamming out as many Primaries as possible, and with any cdr, usually only Wizard can hit faster than 0.7s (Pyromancer s1's ogcd). Grenadier can technically match this, but her best primary gems put her at much higher average gcd. More importantly, you want all % procs that will be relevant to you throughout the game, to go on you instead of another character",
         synergies: {
             items: [
                 "O2",
                 "E2",
-                "E1"
+                "E1",
+                "Haunted Gloves",
+                "Kunoichi Hood",
+                "Shadow Bracelet",
+                "Darkcloud Necklace",
+                "Usagi Kamen",
+                "Colorful Earrings"
             ],
-            note: ""
+            note: "I'm not going to list every % proc item, but another cute thing about having an external % proc is that you can now easily buy E3 without having to worry about cutting off your innate %. To be noted, this procs on use and not on hit, so if somehow you have a 0 damage primary, it will still work"
+        },
+        contest: [
+            {
+                character: "Assassin",
+                note: "Likes having % items on her for similar reasons as you and most of her gcd tends to go on Primary. She used to have your niche of being able to take every item and then dealing the entire team's dps, but you just do it better now."
+            },
+            {
+                character: "Grenadier",
+                note: "While her average gcd tends to go very high as soon as she gets any good Primary gem, she still has s2 to bring it back down and is technically the best user at base. You still want to take this for yourself just to pool % on yourself."
+            },
+            {
+                character: "Wizard",
+                note: "Worse than the other two listed at base with her 1.5s gcd Primary, but has a pretty strong highroll out at either g4 or s1. Her s1 outpaces yours by a margin, however is more annoying to use without support."
+            }
+        ]
+    },
+
+    assassin_knife: {
+        title: "Assassin's Knife",
+        description: "Your Secondary has a 30% chance of dealing an additional 2 blows, dealing 50 damage each, in a radius around your target enemy.",
+        tier: "A-",
+        summary: "Your gameplan revolves around you being able to spam Secondary as much as possible. More importantly, you want all % procs that will be relevant to you throughout the game, to go on you instead of another character",
+        synergies: {
+            items: [
+                "E3",
+                "Windbite Dagger",
+                "Haunted Gloves",
+                "Kunoichi Hood",
+                "Shadow Bracelet",
+                "Darkcloud Necklace",
+                "Usagi Kamen",
+                "Colorful Earrings"
+            ],
+            note: "I'm not going to list every % proc item, but another cute thing about having an external % proc is that you can now easily buy E3 without having to worry about cutting off your innate %. E3 also doubly acts as a synergy as it leaves way more gcd time to go on Secondary (now the only ability that uses all your gcd time).\n\nTo be noted, this procs on use and not on hit, so if you have a 0 damage Secondary, it will still work"
+        },
+        contest: [
+            {
+                character: "Dancer",
+                note: "Likes having % items on her for similar reasons as you, but does it way worse than you as her Secondary's gcd is far more contested than yours"
+            },
+        ],
+        cope: [
+            {
+                character: "Wizard",
+                note: "Has a very strong highroll out in either s2 or g4, and her s2+g4 outpaces any usage you could have of this, let alone her s1+s2+g4."
+            },
+            {
+                character: "Defender",
+                note: "Has a decent highroll out in s2, but unlike Wizard, doesn't really have much of a future in a % based gameplan"
+            }
+        ],
+    },
+
+    ninjutsu_scroll: {
+        title: "Ninjutsu Scroll",
+        tier: "A-",
+        description: "Your Special has a 30% chance of dealing an additional 3 blows, dealing 150 damage each, in a radius around your target enemy.",
+        summary: "This is decent on you, but you should probably give it to someone else as you have gameplans that will pivot out of making full use of it. Still strong at base and of course has a % attached to it",
+        synergies: {
+            items: [
+                "Kunoichi Hood",
+                "Shadow Bracelet",
+                "O2",
+                "E2",
+                "O3"
+            ],
+            note: "o3 is so bad, Ninjutsu Scroll alone is not really worth buying that terrible gem. Maybe next to nothing into a bad matchup. o2 + s3 is kind of cute with Ninjutsu Scroll, o2 + e3 also fairly strong. Having external % to allow you to freely click E3 without losing innate % also very nice"
+        },
+        give: [
+            {
+                character: "Spellsword",
+                note: "Spams her Special a lot at base without any downside, and her lategame tends towards Special spam anyway. Has 2 gem highrolls and is priority on Gemini, so this never really falls off on her. Is probably the best character to get this."
+            },
+            {
+                character: "Hammermaid",
+                note: "Spams special constantly, has g3, don't have to say much here"
+            },
+            {
+                character: "Sniper",
+                note: "Similar to Spellsword, but to a lesser degree"
+            },
+            {
+                character: "Dancer",
+                note: "Similar to Spellsword, but to a lesser degree. Also likes % items for similar reasons to you"
+            }
+        ]
+    },
+
+    throwing_dagger: {
+        title: "Throwing Dagger",
+        description: "Every 5s, fires a projectile at your targeted enemy that deals 120 damage. Cooldown resets every time you use your Special.",
+        tier: "A- (o2 slop but good)",
+        summary: "A worse version of Pidgeon Bow, with slightly higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr. Cdr doubly good as it puts it into E2 spammable range. While you want this because it's a cd item, other characters want it as it's a special spam item",
+        synergies: {
+            items: [
+                "E2",
+                "O2",
+                "Old Bonnet",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Firescale Corset",
+                "Mermaid Scalemail",
+                "Dark Wings",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Comforting Coat",
+                "Lion Charm",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies just like Pidgeon Bow. e3 + o2 also fairly fast at proccing this, and while o2 + s3 and o3 are technically synergies for this too, the item isn't strong enough to build around special spam just to use it"
+        },
+        similar: [
+            {
+                character: "Spellsword",
+                note: "Spams her Special a lot at base without any downside, and her lategame tends towards Special spam anyway. Has 2 gem highrolls and is priority on Gemini, so this never really falls off on her."
+            },
+            {
+                character: "Hammermaid",
+                note: "Spams special constantly, has g3, don't have to say much here"
+            },
+            {
+                character: "Sniper",
+                note: "Similar to Spellsword, but to a lesser degree"
+            },
+            {
+                character: "Dancer",
+                note: "Similar to Spellsword, but to a lesser degree. Also has a funny highroll in o3 to make it a 1s item"
+            }
+        ]
+    },
+
+    shadow_bracelet: {
+        title: "Shadow Bracelet",
+        description: "Abilities and loot that hit more than once deal 30 more damage.",
+        tier: "A-",
+        summary: "Nearly doubles your Secondary, but more importantly is a lot of damage on any of your loot that multihits",
+        synergies: {
+            note: "too lazy to list synergies, s2 and s3 works but that's obvious, I trust you to use your brain for what loot works and what doesn't"
+        },
+        similar: [
+            {
+                character: "Spellsword",
+                note: "Works on all her abilities"
+            },
+            {
+                character: "Assassin",
+                note: "Works on her Primary and makes her strongest Primary gem better, and a lot of her Secondary gems better. She also likes dealing damage off of loot like you, which is a boost she gets too"
+            },
+
+            {
+                character: "Dancer",
+                note: "Has multihit on both her Primary and Secondary, which gets the bonus boosted with Charge. Also has several highrolls off of Bracelet"
+            }
+        ]
+    },
+
+    tabi: {
+        title: "Shinobi Tabi",
+        description: "Standing still will cause you to Vanish (for 5s) and resets your Special. Available every 8s. Starts battle on cooldown. Slightly increases movement speed.",
+        tier: "unrankable (qol and other misc)",
+        summary: "i mean. You will only click this for the insane amount of survival it gives you. Terrible for dps, while half the cast really wants this for the dps and will still use the survival fine. I'm not even going to bother with listing characters who you give this up to, because it's pretty much everyone. You just never want to be using uncharged Special. A big Obsidian Rod is one of the only times you might want to end up contesting for it and even then maybe just leave it to someone else",
+        synergies: {
+            items: [
+                "O2",
+                "Pajama Hat",
+                "Firescale Corset",
+            ],
+            note: "Any cdr will make you nearly permanently invincible (Corset is just permanent) as long as you deal no damage. Technically s4 and Smoke Shield are synergies, letting you use more abilities in Vanish but like..."
+        }
+    },
+
+    kunoichi_hood: {
+        title: "Kunoichi Hood",
+        description: "Your abilities do 15 more damage. Your loot does 50 more damage. Slightly increases movement speed.",
+        tier: "A",
+        summary: "50 whole ass damage on your loot holy crap. Also minor boost on all your abilities when you throw out a million a second, but 50 whole ass damage on your loot. Some characters like to multihit more, but the +50 on loot is rarer and matters way more than the minor +15 part",
+        synergies: {
+            note: "too lazy to list synergies, s2 and s3 are more boosted than usual but that's obvious, I trust you to use your brain for what loot works and what doesn't"
         },
     },
+
+    dragonhead_spear: {
+        title: "Dragonhead Spear",
+        description: "Your Primary is 40% more powerful, but gains a cooldown of 3s. Also slightly reduces movement speed.",
+        tier: "don't do this",
+        summary: "It's not that hard to make this usable, but 40% is too little of a boost for all that effort and making a lot of your strongest items terrible. Vega Spear is 70%, is infinitely easier to make usable and opens a few cool stuff. You don't really want to be wasting a slot on 40% and the additional cd makes all your usual cdr items infinitely worse. While I do prefer clicking slightly worse items that are at least usable on Pyro when they're completely unpickable on others (like Vega Spear), this item is just not worth your effort",
+        synergies: {
+            items: [
+                "Rabbitluck G4",
+                "R2",
+                "G2",
+                "O1",
+                "R1"
+
+            ],
+            note: "usually only pickable if you have g2/r2 or Rabbitluck, but also like, click literally anything else"
+        },
+    },
+
+    greysteel_shield: {
+        title: "Greysteel Shield",
+        description: "Your Defensive has a 30% larger radius. Invulnerability effects last 1s longer.",
+        tier: "this exists",
+        summary: "why would you click this. i mean it's not negative but like...",
+    },
+
+
+
+
 
 
 

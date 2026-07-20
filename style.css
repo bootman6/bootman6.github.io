@@ -42,25 +42,39 @@ body {
 
 .ember {
     position: absolute;
-    width: 3px;
-    aspect-ratio: 1;
-    border-radius: 50%;
 
-    background: var(--fire-bright);
-    opacity: 0.08;
+    border-radius: 40% 60% 50% 70%;
 
-    filter: blur(.6px);
+    background:
+        radial-gradient(circle at 35% 35%,
+            #fff7c5 0%,
+            #ffd36b 20%,
+            #ff8b3d 55%,
+            rgba(255,90,20,.2) 100%);
 
+    filter: blur(.4px);
     animation: drift linear infinite;
 }
 
 @keyframes drift {
-    from {
-        transform: translate(0, 0);
+    0% {
+        transform: translate(0, 0) rotate(0deg);
     }
 
-    to {
-        transform: translate(var(--dx), -120px);
+    25% {
+        transform: translate(calc(var(--dx) * .4), -35px) rotate(15deg);
+    }
+
+    50% {
+        transform: translate(calc(var(--dx) * -.3), -70px) rotate(-10deg);
+    }
+
+    75% {
+        transform: translate(calc(var(--dx) * .6), -100px) rotate(8deg);
+    }
+
+    100% {
+        transform: translate(var(--dx), -140px) rotate(20deg);
     }
 }
 

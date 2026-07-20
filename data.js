@@ -2207,7 +2207,39 @@ const items = {
         ],
     },
 
-    
+    flame_bow: {
+        title: "Flame Bow",
+        description: "Every 10s, fires a projectile at your targeted enemy that deals 180 damage and applies Burn.",
+        tier: "A- (o2 slop but good)",
+        summary: "A worse version of Pidgeon Bow, with technically higher base dps. Similar to that, works nicely with things you want to click anyway like Lion Charm or cdr.",
+        synergies: {
+            items: [
+                "E2",
+                "O2",
+                "Old Bonnet",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Firescale Corset",
+                "Mermaid Scalemail",
+                "Dark Wings",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Quartz Shield",
+                "Pajama Hat",
+                "Comforting Coat",
+                "Lion Charm",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies just like Pidgeon Bow. The Burn is affected by how much damage the projectile deals, which means Bonnet will apply a 250 Burn "
+        },
+    },
+
+
 
 
 

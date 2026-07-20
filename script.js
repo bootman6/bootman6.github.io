@@ -104,7 +104,7 @@ function showItem(id) {
 
     html += renderPeople(
         "Similar priority, so try to find another item",
-        item.equal
+        item.similar
     );
 
     html += renderPeople(
@@ -135,13 +135,6 @@ function hideSidebar() {
 }
 
 window.onload = () => {
-    const saved = localStorage.getItem("selectedItem");
-
-    if (saved && items[saved]) {
-        showItem(saved);
-    } else {
-        showItem(Object.keys(items)[0]);
-    }
 
     const root = document.getElementById("tierlist");
 
@@ -168,19 +161,23 @@ window.onload = () => {
         },
         {
             id: "Rabbitluck cope",
-            description: "Usually mediocre without Rabbitluck, insane with."
+            description: "Usually mediocre without Rabbitluck, insane with. Anything below this tier will probably not have priority charts because either these items are not contested much, or they are insane on someone else while being mediocre on you and you should just let them have it"
         },
         {
             id: "A- (o2 slop but good)",
-            description: ""
+            description: "(Almost) every run that you don't see Rabbitluck in, you just want to instantly buy o2, so you want the gem to be as good as possible on buy. These are the fairly good o2 buys, that also usually make e2 a better buy too"
         },
         {
             id: "A-",
-            description: "Items that amplify what your other items do (Kunoichi Hood, Haunted Gloves and Old Bonnet are exceptions because of how big their numbers are). Either by directly boosting their numbers like Bleed, or by providing a generic % proc "
+            description: "Items that amplify what your other items do (Kunoichi Hood, Haunted Gloves and Old Bonnet are exceptions because of how big their numbers are). Either by directly boosting their numbers like Bleed, or by providing a generic % proc. "
         },
         {
             id: "B (o2 slop but mid)",
-            description: ""
+            description: "(Almost) every run that you don't see Rabbitluck in, you just want to instantly buy o2, so you want the gem to be as good as possible on buy. These are the mediocre o2 copes, and won't work well with e2, but I guess these exist too"
+        },
+        {
+            id: "B",
+            description: "Decent early game items, but often end up falling off hard by lategame. While Timespace technically falls under this too, that item is a bit too obscene early and can be built around lategame, to put it here"
         },
         {
             id: "someone should take these (support)",
@@ -249,4 +246,23 @@ window.onload = () => {
         section.appendChild(cards);
         root.appendChild(section);
     }
+
+    const saved = localStorage.getItem("selectedItem");
+
+    if (saved && items[saved]) {
+        showItem(saved);
+    } else {
+        showItem(Object.keys(items)[0]);
+    }
+
+    document.querySelectorAll("details").forEach(details => {
+    const key = `details:${details.id}`;
+
+    details.open = localStorage.getItem(key) === "true";
+
+    details.addEventListener("toggle", () => {
+        localStorage.setItem(key, details.open);
+    });
+});
+
 };

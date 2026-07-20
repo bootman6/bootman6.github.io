@@ -27,6 +27,53 @@ const items = {
             }
         ]
     },
+    lion_charm: {
+        title: "Lion Charm",
+        description: "Deal 180 damage to nearby enemies when an ability or loot with a cooldown is activated.",
+        tier: "S+",
+        summary: "Highly contested item, and for a reason, every character can use this well to some degree. Your entire gameplan is built in a way, that, as a side effect, maximises Lion Charm. As a result, at your best, you are the fastest proccer of Lion Charm in the game. You already prioritise cdr, low cd items, you have 2 gems (o2 and e2) that heavily boost proccing them, your Primary is a 3s ogcd ability, and your best Special is a low cd ogcd ability.",
+        synergies: {
+            items: [
+                "O2",
+                "E2",
+                "S1",
+                "E3",
+                "G4",
+                "Quartz Shield",
+                "Mermaid Scalemail",
+                "Firescale Corset",
+                "Pajama Hat",
+                "Pidgeon Bow"
+            ],
+            note: "Not listing out all of them, but Lion Charm means you just make your usual Pyro decisions, but get a far stronger payoff for it. Cdr, low cd items, the usual s1/o2/e3 bread butter. And rabbitluck g4 of course."
+        },
+        contest: [
+            {
+                character: "Ancient",
+                note: "At base, uses this about as well as you, and scales fairly high. Just not as high as you tend to, and doesn't usually have her entire gameplan based around proccing a lot of non gcd-locked cds. Ancient g4 is also much weaker as a Lion Charm activator than Pyromancer g4"
+            },
+            {
+                character: "Sniper",
+                note: "At base, uses this better than you, but doesn't scale much higher and has to alter her picks to make Lion Charm pop off, while your normal decisions already make it pop off"
+            },
+            {
+                character: "Spellsword",
+                note: "Same as Sniper"
+            },
+            {
+                character: "Wizard",
+                note: "Can't proc as fast as the characters above at base, but still procs it fairly fast, and can get it to gcd rate of proccing with gems. Also likes clicking cd items as part of her gameplan, and has o1 to proc them faster, however, you have priority on most of the smaller cd items."
+            },
+            {
+                character: "Heavyblade",
+                note: "Can't proc it as fast as the characters above, but still procs it fairly fast at base and can get it to gcd rate. Also likes cdr as part of her gameplan, however, you have priority on them"
+            },
+            {
+                character: "Dancer",
+                note: "Same as Wizard, except with o3 instead of o1"
+            }
+        ]
+    },
     bonnet: {
         title: "Old Bonnet",
         description: "Abilities and loot that hit once now deal 250 damage, regardless of other loot effects or ability effects.",
@@ -101,11 +148,75 @@ const items = {
             }
         ]
     },
+       bloodflower: {
+        title: "Bloodflower Brooch",
+        description: "All abilities deal 40 damage 2 times to the 2 closest enemies facing away from you.",
+        tier: "S+",
+        summary: "Very highly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible, along with an e3 buy at some point, or even a g4\n\n To be noted, summons are always backstabbed, spinning enemies (like Avy) are always backstabbed, and phase 2 of bosses is always backstabbed",
+        synergies: {
+            items: [
+                "Haunted Gloves",
+                "Windbite Dagger",
+                "S1",
+                "O2",
+                "E2",
+                "E3",
+                "G4",
+                "E1",
+            ],
+            note: "Even with o2/cdr, s1 is a fine buy, just because s1's ogcd is 0.7s while the base ogcd is 1s. I hesitate to recommend e1 as a synergy, as you will find some form of cdr at some point, and with any cdr, e1 is just worse at ability spam than base Primary. However if you do find gcd reduction like Windbite, e1 is bis as it also gives a global 20% buff that applies to Brooch itself."
+        },
+        contest: [
+            {
+                character: "Spellsword",
+                note: "Starts off slightly better than you at base, but doesn't scale much higher."
+            },
+            {
+                character: "Bruiser",
+                note: "Same as Spellsword"
+            },
+            {
+                character: "Shadow",
+                note: "Same as Spellsword"
+            }
+        ],
+        cope: [
+            {
+                character: "Defender",
+                note: "s2 + s3 is almost as good as Pyro's peak, while being a gameplan Defender likes to commit to, and s2 is a fairly strong gem Defender wants to buy anyway"
+            },
+            {
+                character: "Wizard",
+                note: "s1 + s2 by itself is better than Pyro's peak, as long as the Wizard is content being stuck in 1 place while casting it, but even each gem individually is a fairly strong highroll with Brooch"
+            },
+            {
+                character: "Hammermaid",
+                note: "s1 + o2 is very fast, and she also has other fast gcd outs"
+            },
+            {
+                character: "Assassin",
+                note: "o2 s2 have fallen from grace, but these are still fairly fast gems. Not faster than you though."
+            },
+            {
+                character: "Heavyblade",
+                note: "Has a fair few low gcd gems"
+            },
+            {
+                character: "Druid",
+                note: "Has s1 I guess, but in this case you also have s1"
+            },
+            {
+                character: "Grenadier",
+                note: "Is still the best character at base to click Brooch, but it should really go on you instead, as her best gems make her average gcd way higher than you"
+            }
+        ]
+    },
+
     obi_rod: {
         title: "Obsidian Rod",
         description: "Your Special's strength becomes the total cooldown time of all your abilities and loot, in seconds, multiplied by 10, divided by the times it hits your target (Maximum of 1000 total).",
-        tier: "S+",
-        summary: "Unfortunately this item is positive at base on you (+40, +60 with charge) and scales pretty well. I personally do not like this item, because it forces you into a certain type of run, that runs counter to what you usually want to be doing. That being said, it is very strong with enough cd, can't ever actively brick you, and does mean you aren't directly contesting most items anymore as you just click big cd items that are usually not that good",
+        tier: "S",
+        summary: "Unfortunately this thing is positive at base on you (+40, +60 with charge) and scales pretty well. I personally dislike this item, because it forces you into a certain type of run, that runs counter to what you usually want to be doing. That being said, it is very strong with enough cd, can't ever actively brick you, and does mean you aren't directly contesting most items anymore as you just click big cd items that are usually not very good. \nOn the other hand, most characters with enough cd can use the Rod of evil well, while not being able to click the wide range of items that you can, so you know. Try to give this item up if you can, even though it's very strong on you.",
         synergies: {
             items: [
                 "G2",
@@ -149,7 +260,7 @@ const items = {
             ],
             note: "S2 counts your strength to calculate the 3 additional hits, which means with base Timespace, S2 will do 135x5, not 54x5. Timespace s2, either with Ruins Sword or Windbite Dagger, is better than Special. \n Timespace with both Ruins and Windbite is a ridiculous 756 dps, and with s2 r3 a completely ridiculous 1568 dps, all before crits, levels and buffs."
         },
-        equal: [
+        similar: [
             {
                 character: "Dancer",
                 note: "Has a strong Timespace at base, on an ability she likes spamming the most, and has some very strong highrolls. She can singlehandedly max out Timespace with e3, has access to charging her secondary, and has both s2 and r2 to benefit further from Timespace, rather than just s2."
@@ -293,53 +404,7 @@ const items = {
         ]
     },
 
-    lion_charm: {
-        title: "Lion Charm",
-        description: "Deal 180 damage to nearby enemies when an ability or loot with a cooldown is activated.",
-        tier: "S+",
-        summary: "Highly contested item, and for a reason, every character can use this well to some degree. Your entire gameplan is built in a way, that, as a side effect, maximises Lion Charm. As a result, at your best, you are the fastest proccer of Lion Charm in the game. You already prioritise cdr, low cd items, you have 2 gems (o2 and e2) that heavily boost proccing them, your Primary is a 3s ogcd ability, and your best Special is a low cd ogcd ability.",
-        synergies: {
-            items: [
-                "O2",
-                "E2",
-                "S1",
-                "E3",
-                "G4",
-                "Quartz Shield",
-                "Mermaid Scalemail",
-                "Firescale Corset",
-                "Pajama Hat",
-                "Pidgeon Bow"
-            ],
-            note: "Not listing out all of them, but Lion Charm means you just make your usual Pyro decisions, but get a far stronger payoff for it. Cdr, low cd items, the usual s1/o2/e3 bread butter. And rabbitluck g4 of course."
-        },
-        contest: [
-            {
-                character: "Ancient",
-                note: "At base, uses this about as well as you, and scales fairly high. Just not as high as you tend to, and doesn't usually have her entire gameplan based around proccing a lot of non gcd-locked cds. Ancient g4 is also much weaker as a Lion Charm activator than Pyromancer g4"
-            },
-            {
-                character: "Sniper",
-                note: "At base, uses this better than you, but doesn't scale much higher and has to alter her picks to make Lion Charm pop off, while your normal decisions already make it pop off"
-            },
-            {
-                character: "Spellsword",
-                note: "Same as Sniper"
-            },
-            {
-                character: "Wizard",
-                note: "Can't proc as fast as the characters above at base, but still procs it fairly fast, and can get it to gcd rate of proccing with gems. Also likes clicking cd items as part of her gameplan, and has o1 to proc them faster, however, you have priority on most of the smaller cd items."
-            },
-            {
-                character: "Heavyblade",
-                note: "Can't proc it as fast as the characters above, but still procs it fairly fast at base and can get it to gcd rate. Also likes cdr as part of her gameplan, however, you have priority on them"
-            },
-            {
-                character: "Dancer",
-                note: "Same as Wizard, except with o3 instead of o1"
-            }
-        ]
-    },
+    
     blackhole_charm: {
         title: "Blackhole Charm",
         description: "Deal 200 damage to all enemies when you use an ability or loot item with a cooldown of 10s or more. Hits one extra time for every 10s longer the cooldown is than that, up to 5 times.",
@@ -362,7 +427,7 @@ const items = {
                 note: "Rabbitluck g4 will make you faster at proccing Blackhole, but Spellsword's lategame already tends towards making Blackhole very spammable. Just a very strong item on her."
             }
         ],
-        equal: [
+        similar: [
             {
                 character: "Sniper",
                 note: "Has slightly higher usage at base, but requires much more micro than Pyromancer does, and Pyromancer will usually outscale Sniper's Blackhole usage"
@@ -452,7 +517,7 @@ const items = {
             ],
             note: "Any cdr puts your Primary to ogcd limit, and puts E3 and a lot of items into \"spammable inside Abyssal Flame\" range. I won't list every small cd item, but you want to be clicking these anyway, and Corset lets these pop off"
         },
-        equal: [
+        similar: [
             {
                 character: "Ancient",
                 note: "At base, just barely better on Ancient solely due to how disgusting a low cd defensive on her is. You are both the best users in the game"
@@ -522,69 +587,7 @@ const items = {
             }
         ]
     },
-    bloodflower: {
-        title: "Bloodflower Brooch",
-        description: "All abilities deal 40 damage 2 times to the 2 closest enemies facing away from you.",
-        tier: "S+",
-        summary: "Very highly contested item, and while you are not the best user at base (Grenadier is), you are close already. You will only get better while Grenadier tends to get worse, and the other low gcd characters don't get much better. Your Primary is already an ogcd ability, and your gameplan is usually to make it as spammable as possible, along with an e3 buy at some point, or even a g4\n\n To be noted, summons are always backstabbed, spinning enemies (like Avy) are always backstabbed, and phase 2 of bosses is always backstabbed",
-        synergies: {
-            items: [
-                "Haunted Gloves",
-                "Windbite Dagger",
-                "S1",
-                "O2",
-                "E2",
-                "E3",
-                "G4",
-                "E1",
-            ],
-            note: "Even with o2/cdr, s1 is a fine buy, just because s1's ogcd is 0.7s while the base ogcd is 1s. I hesitate to recommend e1 as a synergy, as you will find some form of cdr at some point, and with any cdr, e1 is just worse at ability spam than base Primary. However if you do find gcd reduction like Windbite, e1 is bis as it also gives a global 20% buff that applies to Brooch itself."
-        },
-        contest: [
-            {
-                character: "Spellsword",
-                note: "Starts off slightly better than you at base, but doesn't scale much higher."
-            },
-            {
-                character: "Bruiser",
-                note: "Same as Spellsword"
-            },
-            {
-                character: "Shadow",
-                note: "Same as Spellsword"
-            }
-        ],
-        cope: [
-            {
-                character: "Defender",
-                note: "s2 + s3 is almost as good as Pyro's peak, while being a gameplan Defender likes to commit to, and s2 is a fairly strong gem Defender wants to buy anyway"
-            },
-            {
-                character: "Wizard",
-                note: "s1 + s2 by itself is better than Pyro's peak, as long as the Wizard is content being stuck in 1 place while casting it, but even each gem individually is a fairly strong highroll with Brooch"
-            },
-            {
-                character: "Hammermaid",
-                note: "s1 + o2 is very fast, and she also has other fast gcd outs"
-            },
-            {
-                character: "Assassin",
-                note: "o2 s2 have fallen from grace, but these are still fairly fast gems. Not faster than you though."
-            },
-            {
-                character: "Heavyblade",
-                note: "Has a fair few low gcd gems"
-            },
-            {
-                character: "Druid",
-                note: "Has s1 I guess, but in this case you also have s1"
-            },
-            {
-                character: "Grenadier",
-                note: "Is still the best character at base to click Brooch, but it should really go on you instead, as her best gems make her average gcd way higher than you"
-            }
-        ]
-    },
+ 
 
     divine_mirror: {
         title: "Divine Mirror",
@@ -1985,6 +1988,232 @@ const items = {
         tier: "this exists",
         summary: "why would you click this. i mean it's not negative but like...",
     },
+
+    granite_greatsword: {
+        title: "Granite Greatsword",
+        description: "Every 16s, slices a large radius around you dealing 700 damage.",
+        tier: "B (o2 slop but mid)",
+        summary: "This thing has decent base dps but the range is fairly small and almost no one really loves click this. Good thing you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod",
+        synergies: {
+            items: [
+                "O2",
+                "Kunoichi Hood",
+                "Gladiator Helmet",
+                "Greatsword Pendant",
+                "Darkcloud Necklace",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "Headlamp is not usually that insane on you, but items like Granite make it insane. o2 Headlamp alone puts Granite at around 7s~ cd. Another major reason you might click this is to see Obsidian Rod and have it instantly +160."
+        },
+    },
+
+    stonebreaker_staff: {
+        title: "Stonebreaker Staff",
+        description: "Your Special's cooldown is increased by 2s, but deals 40% more damage.",
+        tier: "B",
+        summary: "Completely free 40% at base, however you don't really care about Special in the long term, and it's a negligible dps increase for E3 while also shutting off some cdr E3 E2 line. Unless you will be Specialling till lategame (for example with Obsidian Rod, or with Rabbitluck), this is usually just not worth an item slot, especially when a different character would love 40% boost.",
+        synergies: {
+            items: [
+                "O2",
+                "G2",
+                "Obsidian Rod",
+                "Rabbitluck G4"
+            ],
+        },
+    },
+
+    tough_gauntlet: {
+        title: "Tough Gauntlet",
+        description: "Your abilities and loot all deal 30% more damage, but all GCDs are 0.2s longer.",
+        tier: "A-",
+        summary: "global 30% not much more to say. Goes on whoever wants it tbh, global 30% does mean it applies on your various loot too, but you would rather have an actual item because the downside is fairly real on you.",
+    },
+
+    obsidian_hairpin: {
+        title: "Obsidian Hairpin",
+        description: "Increases Special damage by 20%. Whenever you gain invulnerability, your Special has a 50% chance of resetting.",
+        tier: "don't do this",
+        summary: "This is pretty terrible on you, your base Special is just not worth playing uncharged, and your only big Special gem is non resettable. A lot of characters use this decent to amazingly so just leave it to them. Technically I should put this in niche as you can end up with something Special spammy, and somehow have Garnet Staff too, but like come on",
+        give: [
+            {
+                character: "Defender",
+                note: "has r3."
+            },
+        ]
+    },
+
+    rockdragon: {
+        title: "Rockdragon Mail",
+        description: "Your movement speed is slightly reduced. \nEvery 30 seconds, your Defensive will grant you Dragonskin (for 10 seconds). \nCooldown cannot be reset by ability or loot effects.",
+        tier: "unrankable (qol and other misc)",
+        summary: "honestly this should go to the o2 slop tier, 40% global buff for 10 whole seconds isn't bad at all, but you primarily click this for the iframe. To be noted, Dragonskin does not persist in Spell Manifest's Mirror sections and Merran's Time Slow sections",
+        synergies: {
+            items: [
+                "O2",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Obsidian Rod"
+            ],
+            note: "Headlamp is not usually that insane on you, but items like Rockdragon make it insane. o2 Headlamp alone puts Rockdragon at around 13s~ cd. Another major reason you might click this is to see Obsidian Rod and have it instantly +300."
+        }
+    },
+
+    iron_greaves: {
+        title: "Iron Greaves",
+        description: "Every 12s, standing still will grant brief (1 second) invulnerability and reset your Defensive. Movement speed is slightly reduced. Starts battle on cooldown.",
+        tier: "unrankable (qol and other misc)",
+        summary: "honestly this should go to the o2 slop tier, low cd defensive reset and iframe proc is decent damage, but you primarily click this for the iframe",
+        synergies: {
+            items: [
+                "O2",
+                "R4",
+                "O4",
+                "Obsidian Rod"
+            ],
+            note: "I don't want to list them separately as synergies but cdr with Timemage will put this at a 5s iframe on demand even without the Defensive reset. Greaves' own iframe is also 1 whole second, that's the same as your base iframe"
+        }
+    },
+
+    volcano_spear: {
+        title: "Volcano Spear",
+        description: "Your Primary applies Burn",
+        tier: "A",
+        summary: "Decent at base at around 47 dps, but you are building around making your Primary big after all, so it gets much stronger later",
+        synergies: {
+            items: [
+                "R2",
+                "R1",
+                "G2",
+                "Darkglass Spear",
+                "Giant Stone Club",
+                "Vega Spear",
+                "Flamedancer Dagger",
+                "Crane Katana",
+                "Waterfall Polearm",
+                "Witch's Cloak",
+                "Venom Hood",
+                "Artist's Smock"
+            ],
+            note: "the other Primary buffs and % boosts are also synergies but they're not as good as these so I'm too lazy to list them. Youkai Bracelet also a synergy but like, when are you as Pyromancer clicking that. \n\nAlso too lazy to list debuff synergy items like Beret or other buffs, but Burn only cares about how much damage you dealt with your Primary and then adds on Curse's 10% boost (?? idk don't ask me why only Curse) Witch's Cloak, Venom Hood and Youkai Bracelet's debuff boosts. Nothing else affects Burn."
+        },
+        give: [
+            {
+                character: "Heavyblade",
+                note: "Also wants to build around making her Primary big, and starts off with a way bigger base Primary than you. This of course only implies at base, it doesn't take much to have a better Volcano Spear than Heavyblade (like a single Darkglass Spear)"
+            }
+        ],
+        similar: [
+            {
+                character: "Sniper",
+                note: "Also wants to build around making her Primary big, has o2/s2 to boost this Burn, and usually has priority on Witch's Cloak/Youkai Bracelet/Venom Hood. Has innate access to Supercharge on her Primary at base, and Omegacharge with a gem. She also has some E1 cope available I guess"
+            }
+        ],
+        contest: [
+            {
+                character: "Wizard",
+                note: "I'm probably the only Wizard player who would put this as high as here, but the character starts off at a much higher base Primary than you and Sniper and has multiple build paths that boost her Primary way higher. Her e2 charges her already big ass Primary, her r1 is massive, her g1 gives her flow str, and all that is ignoring that she comes with innate damage buffs, one as large as 60% global"
+            },
+            {
+                character: "Hammermaid",
+                note: "Also wants to build around making her Primary big and starts off at a higher base Primary than you. She however isn't as item hungry as you and can afford to give it up"
+            }
+        ],
+        cope: [
+            {
+                character: "Defender",
+                note: "Has a huge Primary in R1, in which case you might want to give it up to her"
+            },
+            {
+                character: "Assassin",
+                note: "Has a huge Primary in R1"
+            },
+            {
+                character: "Bruiser",
+                note: "Has E1 I guess but also who cares about Bruiser man, that character is not touching a single Primary item with you in the lobby"
+            }
+        ]
+    },
+
+    reddragon_blade: {
+        title: "Reddragon Blade",
+        description: "Your Secondary applies Burn",
+        tier: "this exists",
+        summary: "17 dps NOWAYING",
+        synergies: {
+            items: [
+                "Timespace Dagger"
+            ],
+            note: "why are you even clicking this. it's not even that good with Timespace"
+        }
+    },
+
+    meteor_staff: {
+        title: "Meteor Staff",
+        description: "Your Special applies Burn",
+        tier: "A",
+        summary: "Pretty good at base at around 65-130 dps depending on Primary rng, but this is a highly contested item that you should probably give someone else who uses it better. Pretty much every character has some form of cope available to them with this, so I won't bother listing them. That being said, O2 E3 O4 is a pretty strong Meteor combination, and that alone would allow you to start contesting this from actual Special users. If somehow you have Mountain Staff E3, you are also immediately first priority on Meteor",
+        synergies: {
+            items: [
+                "O2",
+                "E2",
+                "G2",
+                "E3",
+                "O4",
+                "Obsidian Rod",
+                "Mountain Staff",
+                "Witch's Cloak",
+                "Venom Hood",
+                "Artist's Smock"
+            ],
+            note: "the other Special buffs and % boosts are also synergies but they're not as good as these or you as Pyromancer will not be clicking them so I'm too lazy to list them. Youkai Bracelet also a synergy but like, when are you as Pyromancer clicking that. \n\nAlso too lazy to list debuff synergy items like Beret or other buffs, but Burn only cares about how much damage you dealt with your Special and then adds on Curse's 10% boost (?? idk don't ask me why only Curse) Witch's Cloak, Venom Hood and Youkai Bracelet's debuff boosts. Nothing else affects Burn."
+        },
+        give: [
+            {
+                character: "Wizard",
+                note: "if someone is taking it over Wizard, fight for the Wizard. This item was made for her. So tired of people not doing basic maths and insisting other characters have a better Meteor when it requires 5 seconds of you using your brain and a calculator to know it's blatantly false. Yes I did salty maths after a Druid gambled me as Wizard for Meteor on chest 1, insisting it was better, how did you know. \nWizard gets first priority over very few items, and this is one of them. Sometimes another character has a better Meteor but it's pretty rare."
+            },
+            {
+                character: "Defender",
+                note: "Similar to Wizard, one of the few items she has claim over. While the priority is Wizard of the two, Defender is usually second place. Rare to have a character with a better Meteor than those two."
+            },
+            {
+                character: "Dancer",
+                note: "Has a slightly smaller Special than you at base, but can reapply it very consistently. Also tends to do more Special related stuff than you would"
+            },
+
+        ],
+        similar: [
+            {
+                character: "Druid",
+                note: "I did slander Druid, but it does basically double her Special at base. While it won't work very well with the whole cdr -> spam a million Specials thing Druid often does, you usually take all the cdr and Meteor tends to stay basically double damage."
+            }
+            
+        ],
+        contest: [
+            {
+                character: "Assassin",
+                note: "Actually a pretty good item on her, she still has a pretty big Special accounting for Vanish and Backstab, but she can't actually keep up the uptime in Extra and the range is pretty small"
+            },
+            {
+                character: "Hammermaid",
+                note: "Builds towards a big Special (Primary), so it will always be decent on her, and has a good highroll in R3"
+            }
+        ],
+    },
+
+    
+
+
+
+
+
+
 
 
 

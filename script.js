@@ -135,9 +135,7 @@ function hideSidebar() {
 }
 
 window.onload = () => {
-
     const root = document.getElementById("tierlist");
-
     const tiers = [
         {
             id: "W for Windbite",

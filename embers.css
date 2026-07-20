@@ -1,0 +1,125 @@
+#pyro-gif {
+    filter:
+        drop-shadow(0 0 12px var(--fire))
+        drop-shadow(0 0 24px color-mix(in srgb, var(--fire-bright) 1%, transparent));
+    position: relative;
+    z-index: 2;
+    width: 180px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+
+#pyro-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+
+
+#pyro-embers {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+    pointer-events: none;
+    z-index: 1;
+}
+
+#pyro-embers .ember {
+    position: absolute;
+    border-radius: 40% 60% 50% 70%;
+    filter: blur(.4px);
+}
+
+@keyframes pyro-drift {
+    0% {
+        transform:
+            translate(0,0)
+            scale(1)
+            rotate(0deg);
+        opacity: 1;
+    }
+
+    25% {
+        transform:
+            translate(
+                calc(var(--dx) * .25),
+                calc(var(--dy) * .25)
+            )
+            rotate(20deg)
+            scale(.95);
+    }
+
+    50% {
+        transform:
+            translate(
+                calc(var(--dx) * .55),
+                calc(var(--dy) * .55)
+            )
+            rotate(-10deg)
+            scale(.8);
+    }
+
+    75% {
+        transform:
+            translate(
+                calc(var(--dx) * .8),
+                calc(var(--dy) * .8)
+            )
+            rotate(25deg)
+            scale(.55);
+    }
+
+    100% {
+        transform:
+            translate(var(--dx), var(--dy))
+            rotate(40deg)
+            scale(.2);
+
+        opacity: 0;
+    }
+}
+
+#embers {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.ember {
+    position: absolute;
+    border-radius: 40% 60% 50% 70%;
+    background:
+        radial-gradient(circle at 35% 35%,
+            #fff7c5 0%,
+            #ffd36b 20%,
+            #ff8b3d 55%,
+            rgba(255,90,20,.2) 100%);
+
+    filter: blur(.4px);
+    animation: drift linear infinite;
+}
+
+@keyframes drift {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+
+    25% {
+        transform: translate(calc(var(--dx) * .4), -35px) rotate(15deg);
+    }
+
+    50% {
+        transform: translate(calc(var(--dx) * -.3), -70px) rotate(-10deg);
+    }
+
+    75% {
+        transform: translate(calc(var(--dx) * .6), -100px) rotate(8deg);
+    }
+
+    100% {
+        transform: translate(var(--dx), -140px) rotate(20deg);
+    }
+}

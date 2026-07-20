@@ -206,15 +206,16 @@ window.onload = () => {
 
     ];
 
-    for (const tier of tiers) {
-        const tierItems = Object.entries(items)
-            .filter(([id, item]) => item.tier === tier.id);
+    for (const [i, tier] of tiers.entries()) {
+    const tierItems = Object.entries(items)
+        .filter(([id, item]) => item.tier === tier.id);
 
-        if (tierItems.length === 0)
-            continue;
+    if (tierItems.length === 0)
+        continue;
 
-        const section = document.createElement("div");
-        section.className = "tier";
+    const section = document.createElement("div");
+    section.className = "tier";
+    section.style.setProperty("--t", i / (tiers.length - 1));
 
         const heading = document.createElement("h2");
         heading.textContent = `${tier.id}`;

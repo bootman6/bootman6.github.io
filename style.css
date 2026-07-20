@@ -8,6 +8,7 @@
     --text: #f3f1ef;
     --muted: #b9aaa4;
 
+	--crimson: #ff4a4a;
     --fire: #d4553b;
     --fire-bright: #ff7648;
 
@@ -308,6 +309,19 @@ blockquote {
     margin-bottom: .2rem;
 	font-family: "Lobster", sans-serif;
 }
+
+.tier {
+    --t: 0;
+}
+
+.tier h2 {
+    color: color-mix(
+        in oklab,
+        var(--crimson),
+        var(--pyro) calc(var(--t) * 100%)
+    );
+}
+
 
 .tier-description {
     color: var(--muted);

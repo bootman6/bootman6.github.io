@@ -19,7 +19,7 @@ function renderPeople(title, list) {
     for (const person of list) {
         html += `
             <div class="entry">
-                <img src="${asset(person.character)}" alt="${person.character}">
+                <img src="../${asset(person.character)}" alt="${person.character}">
                 <div class="entry-content">
                     <strong>${person.character}</strong>
                     <p>${person.note}</p>
@@ -47,7 +47,7 @@ function renderLinks(title, section) {
         for (const thing of section.items) {
             html += `
                 <div class="icon">
-                    <img src="${asset(thing)}" alt="${thing}">
+                    <img src="../${asset(thing)}" alt="${thing}">
                     <span>${thing}</span>
                 </div>
             `;
@@ -79,7 +79,7 @@ function showItem(id) {
 
     html += `
         <img class="main-icon"
-             src="${asset(item.title)}"
+             src="../${asset(item.title)}"
              alt="${item.title}">
 
         <h2>${item.title}</h2>
@@ -234,7 +234,7 @@ window.onload = () => {
             button.dataset.id = id;
 
             button.innerHTML = `
-                <img src="${asset(item.title)}" alt="${item.title}">
+                <img src="../${asset(item.title)}" alt="${item.title}">
                 <span>${item.title}</span>
             `;
 

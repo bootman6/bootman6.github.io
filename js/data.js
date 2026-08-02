@@ -1143,7 +1143,9 @@ const items = {
                 "S2",
                 "O2",
                 "G2",
-                "S1"
+                "S1",
+                "G4",
+                "G3"
             ],
             note: "While I do say it makes you not insta click e3 on sight, you might want to still do this, but it does come with the risk of you never seeing another % item or gem again, and then you've broken a very strong item. It's not that huge of an antisynergy, the chance you never see another % item is pretty low, but it is something to keep in mind. \n\nConversely, you might not have to be forced to buy something wretched like g2 just to activate Kamen, where g2 is a pretty good activator, but the gem really goes against what you usually want to be doing. G1 is technically an activator, but going from 50% to 60% is just not worth it, compared to being able to roll 50% twice for S1"
         },
@@ -1220,7 +1222,8 @@ const items = {
                 "O2",
                 "Sacred Bow",
                 "Desert Earrings",
-                "Shrinemaiden's Kosode"
+                "Shrinemaiden's Kosode",
+                "Obsidian Rod"
             ],
             note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain."
         }
@@ -1993,7 +1996,7 @@ const items = {
         title: "Granite Greatsword",
         description: "Every 16s, slices a large radius around you dealing 700 damage.",
         tier: "B (o2 slop but mid)",
-        summary: "This thing has decent base dps but the range is fairly small and almost no one really loves click this. Good thing you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod",
+        summary: "This thing has decent base dps but the range is fairly small and almost no one really loves clicking this. Good thing you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod",
         synergies: {
             items: [
                 "O2",
@@ -2216,7 +2219,713 @@ const items = {
             items: [
                 "E2",
                 "O2",
+                "Timemage Cap",
                 "Old Bonnet",
+                "Kunoichi Hood",
+                "Witch's Cloak",
+                "Venom Hood",
+                "Youkai Bracelet",
+                "Artist Smock"
+
+            ],
+            note: "The usual item synergies apply like Pidgeon Bow, I just don't want to list them because there's too many. The Burn is affected by how much damage the projectile deals, which means for example, Bonnet will apply a 250 Burn. \n\nAlso too lazy to list debuff synergy items like Beret or other buffs, but Burn only cares about how much damage you dealt with the projectile and then adds on Curse's 10% boost (?? idk don't ask me why only Curse) Witch's Cloak, Venom Hood and Youkai Bracelet's debuff boosts. Nothing else affects Burn "
+        },
+    },
+
+    phoenix_charm: {
+        title: "Phoenix Charm",
+        description: "If you perish in battle, restore to full HP instead. Only works once.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book"
+        },
+        summary: "not much to say about this that isn't self explanatory, you can play well and have others make mistakes and wipe. I like having 1 safety item if the lobby is fairly inexperienced, no point in having the team's dps if I just die early. Also is an insurance in Spell Manifest, you only need 3 hp to survive even if every Mirror is done wrong, and Charm gives you more than enough. One of the strongest survival items in the game maybe.",
+    },
+
+    demon_horns: {
+        title: "Demon Horns",
+        description: "All your abilities and loot deal 30% more damage. If you use your Defensive, this effect ends until the end of battle.",
+        tier: "A-",
+        synergies: {
+            items: [
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book"
+        },
+        summary: "Unlike Firescale Corset this is pretty bad if you can't actually keep it active for the full fight. 30% global damage is worth a fair bit but your Defensive gems are fairly strong. Might want to ignore it altogether if you're coping for Rabbitluck + G4.",
+    },
+
+    flamewalker_boots: {
+        title: "Flamewalker Boots",
+        description: "All GCDs are shortened by 0.2 seconds and your movement speed is increased significantly. \n\nIf you use your Defensive, this effect ends until the end of battle.",
+        tier: "this exists",
+        synergies: {
+            items: [
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book. Every secondary gem likes the gcd reduction but 0.2 is not that significant for a somewhat large downside"
+        },
+        summary: "Unlike Firescale Corset this is pretty bad if you can't actually keep it active for the full fight, and isn't even that good if you do",
+    },
+
+    diamond_shield: {
+        title: "Diamond Shield",
+        description: "When a % chance succeeds, place down a small field for 2 seconds that erases projectiles. \n\nWhile standing in the field, allies don't take damage. \n\nThis effect has a cooldown of 10 seconds, and can't be reset by ability or loot effects.",
+        tier: "this exists",
+        synergies: {
+            items: [
+                "O2",
+                "Storm Petticoat",
+                "Butterfly Hairpin",
+                "Maid Outfit",
+                "Caver's Cloak",
+                "Polar Coat"
+            ],
+            note: "not listing every % item as a synergy or things like obsidian hairpin that you don't want to click anyway"
+        },
+        summary: "This thing is not easy to time at all without you sacrificing a lot of dps and then can just miss even if you do. Normally all iframe items would go to the qol tier, but this isn't even good for that as you can pretty much never reliably time it. Does act as an extra invulnerability proc wow",
+    },
+
+    peridot_rapier: {
+        title: "Peridot Rapier",
+        description: "Increases Secondary damage by 20%. Every 8s, using your Secondary will grant you brief (0.8 seconds) invulnerability and erase projectiles in a large radius around you.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "O2",
+                "Storm Petticoat",
+                "Butterfly Hairpin",
+                "Maid Outfit",
+                "Caver's Cloak",
+                "Polar Coat"
+            ],
+            note: "yes technically Timespace is a synergy but idc you are not clicking this for the 20%. o2 puts this to around 5s~ cd"
+        },
+        summary: "20% pretty meh for dps, and the iframe is on an uncomfortable button since you want to keep spamming Secondary,  but the timer is so short you can just briefly stop pressing Secondary if the mech looks suspicious",
+    },
+
+    garnet_staff: {
+        title: "Garnet Staff",
+        description: "Increases Special damage by 20%. Your Special will erase projectiles in a radius around you and grant brief (0.8s) invulnerability.",
+        tier: "unrankable (qol and other misc)",
+        items: [
+                "Storm Petticoat",
+                "Butterfly Hairpin",
+                "Maid Outfit",
+                "Caver's Cloak",
+                "Polar Coat"
+            ],
+
+        summary: "20% pretty meh for dps, but the iframe is on a fairly good button. You can just stop pressing Special for a bit and instantly get an extra iframe. o2+s3 is kind of cute to proc this often for \"when you gain invuln\" effects, o2+e3 is pretty fast too. I refuse to name o3 as a synergy though",
+    },
+
+    emerald_chestplate: {
+        title: "Emerald Chestplate",
+        description: "The counter on this item will decrease instead of you taking damage. The counter starts at 3 on pickup.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book"
+        },
+        summary: "not much to say about this that isn't self explanatory, you can play well and have others make mistakes and wipe. I like having 1 safety item if the lobby is fairly inexperienced, no point in having the team's dps if I just die early. Also is an insurance in Spell Manifest, you only need 3 hp to survive even if every Mirror is done wrong, and Chestplate gives you more than enough. Worse than Phoenix Charm and far more of a hassle to keep alive but you know.",
+    },
+
+    sapphire_violin: {
+        title: "Sapphire Violin",
+        description: "Every 18s, grants Elegy to all allies. Breaks if you take damage 2 times. Starts battle on cooldown.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "O2",
+                "Lonesome Pendant",
+                "Obsidian Rod",
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book. Counts for Obsidian Rod even when disabled"
+        },
+        summary: "can you keep this alive?",
+    },
+
+    ruby_circlet: {
+        title: "Ruby Circlet",
+        description: "Your Special deals 80% more damage. Breaks if you take damage once.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book."
+        },
+        summary: "can you keep this alive?",
+    },
+
+    amethyst_bracelet: {
+        title: "Amethyst Bracelet",
+        description: "Deal 30% more damage. Breaks if you take damage 3 times.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book."
+        },
+        summary: "can you keep this alive?",
+    },
+
+    topaz_charm: {
+        title: "Topaz Charm",
+        description: "Gain 8 extra Gold at the end of each fight. Breaks if you take damage 3 times.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "Queen's Crown",
+                "Royal Staff",
+                "Apple Plate",
+                "Fanciful Book"
+            ],
+            note: "Counts as a disabled item for Apple Plate/Fanciful Book."
+        },
+        summary: "can you keep this alive? It's alright for a chest 1 click, being able to buy 2 gems is a good power boost. That being said, you don't have that much strength off of just your gems since you are so loot dependent for your strength, and you should be trying to click even a semi decent item over a bit of extra gold",
+    },
+
+    brightstorm_spear: {
+        title: "Brightstorm Spear",
+        description: "Has a 30% chance of dealing 100 damage to all enemies when your Primary does damage.",
+        tier: "A-",
+        summary: "Bad Wakizashi in almost every way on you as none of your Primary gems allow you to multihit. Still alright but it does mean it's way more contested than Wakizashi is. The only real reason you would want to click this over like, Defender is that you want all % procs that will be relevant to you throughout the game, to go on you instead of another character",
+        synergies: {
+            items: [
+                "O2",
+                "E2",
+                "E1",
+                "Old Bonnet",
+                "Kunoichi Hood",
+                "Shadow Bracelet",
+                "Darkcloud Necklace",
+                "Usagi Kamen",
+                "Colorful Earrings"
+            ],
+            note: "I'm not going to list every % proc item, but another cute thing about having an external % proc is that you can now easily buy E3 without having to worry about cutting off your innate %. To be noted, this procs on hit and not on use, so if somehow you have a 0 damage primary, it will not work"
+        },
+        give: [
+            {
+                character: "Defender",
+                note: "Doesn't care about the % part, but she's the best Brightstorm user in the game, and this item alone would make her the priority for all % items in the lobby. So you're probably sad after giving this up to her."
+            },
+            {
+                character: "Assassin",
+                note: "Likes having % items on her for similar reasons as you and most of her gcd tends to go on Primary. She used to have your niche of being able to take every item and then dealing the entire team's dps, but you just do it better now."
+            },
+            {
+                character: "Dancer",
+                note: "Likes having % items on her for similar reasons as you and does have a funny highroll in e1 and a less funny one in s1. This item alone would make her priority for all % items in the lobby, so you're sad after she gets this."
+            },
+            {
+                character: "Shadow",
+                note: "Doesn't care about the % part, but she uses it better than you at base, and has 2 very strong highrolls for Brightstorm and 1 decent highroll for it. With Brightstorm g1/s1 alone, she's the priority for % items now."
+            },
+
+        ],
+
+        similar: [
+            {
+                character: "Grenadier",
+                note: "While her average gcd tends to go very high as soon as she gets any good Primary gem, she still has s2 to bring it back down and is technically the best user at base. You still want to take this for yourself just to pool % on yourself."
+            },
+            {
+                character: "Wizard",
+                note: "Worse than the other two listed at base with her 1.5s gcd Primary, but has a pretty strong highroll out at either g4 or s1. Her s1 outpaces yours by a margin, however is more annoying to use without support."
+            }
+        ]
+    },
+
+    darkstorm_knife: {
+        title: "Darkstorm Knife",
+        description: "Has a 30% chance of dealing 100 damage to all enemies when your Secondary does damage.",
+        tier: "A-",
+        summary: "Your gameplan revolves around you being able to spam Secondary as much as possible. More importantly, you want all % procs that will be relevant to you throughout the game, to go on you instead of another character. Just better Assassin's Knife in almost every way. Even if there's a situationally better Darkstorm character like Spellsword/Sniper/Dancer S2 without you also having S2, you want to try to get it anyway since you want to be building towards %. That being said, most of the time this is just on you.",
+        synergies: {
+            items: [
+                "S2",
+                "E3",
+                "E1",
+                "Old Bonnet",
+                "Kunoichi Hood",
+                "Shadow Bracelet",
+                "Darkcloud Necklace",
+                "Usagi Kamen",
+                "Colorful Earrings"
+            ],
+            note: "I'm not going to list every % proc item, but another cute thing about having an external % proc is that you can now easily buy E3 without having to worry about cutting off your innate %. E3 also leaves a lot more gcd time on Secondary so win win. To be noted, this procs on hit and not on use, so if somehow you have a 0 damage primary, it will not work"
+        },
+        contest: [
+            {
+                character: "Dancer",
+                note: "Likes having % items on her for similar reasons as you, but does it way worse than you as her Secondary's gcd is far more contested than yours. That being said you should just take this from Dancer unless there's already an s2 and you didn't s2 as well, and then be sad because every % item is now Dancer's"
+            },
+        ],
+        cope: [
+            {
+                character: "Sniper",
+                note: "A well supported s2 can outpace your own, but it does need to be well supported in the first place as she doesn't have much of a future in % based gameplans"
+            },
+            {
+                character: "Wizard",
+                note: "Has a decent highroll out in either s2 or g4"
+            },
+            {
+                character: "Spellsword",
+                note: "If she bought s2 and you didn't, you might want to give this up to her. O2 is not strong enough of a cope for Darkstorm to go on her"
+            }
+        ],
+    },
+
+    crown_of_storms: {
+        title: "Crown of Storms",
+        description: "When a % chance succeeds, deal 200 damage to all enemies.",
+        tier: "S",
+        summary: "One of the best items that proc on %. I'm not going to list every character, but pretty much everyone has some access to % in their gems more or less, even if it's something as bad as Defender g3, and everyone can soak up % items to some extent. You just want that to be you. To be noted, this hits all enemies screenwide, so it's stronger than usual into Subterra Sanctum or Churchmouse Street",
+        synergies: {
+            items: [
+                "S2",
+                "O2",
+                "G2",
+                "S1",
+                "G4",
+                "G3",
+                "Old Bonnet",
+                "Kunoichi Hood",
+                "Darkcloud Necklace"
+            ],
+            note: "While I do say it makes you not insta click e3 on sight, you might want to still do this, but it does come with the risk of you never seeing another % item or gem again, and then you've broken a very strong item. It's not that huge of an antisynergy, the chance you never see another % item is pretty low, but it is something to keep in mind. \n\nConversely, you might not have to be forced to buy something wretched like g2 just to activate Crown, where g2 is a pretty good activator, but the gem really goes against what you usually want to be doing. G1 is technically an activator, but going from 50% to 60% is just not worth it, compared to being able to roll 50% twice for S1\n\n I'm too lazy to list off every % proc but I believe in you to figure them out."
+        },
+        contest: [
+            {
+                character: "Dancer",
+                note: "Also starts with % at base, has multiple gems with more % on them and Crown will usually never fall off on her. The reason I think you should still take Crown is that it's better for 1 character to soak up all the % based items, and you want this to be you instead of Dancer"
+            },
+            {
+                character: "Wizard",
+                note: "People call me a coper for putting Wizard here, but it's because they straight up forget how the kit works. She starts with 30% on a spammable skill!!! She has an upgrade that puts it to a 0.5s gcd!!! And she has access to a 60% uptime innate Rabbitluck!!! Once again, the reason you should be taking it, is because you want % based items to be on you."
+            }
+        ],
+    },
+
+    lightning_bow: {
+        title: "Lightning Bow",
+        description: "Every 12s, fires a projectile at your targeted enemy that deals 300 damage. Cooldown instantly resets when a % chance succeeds.",
+        tier: "S",
+        summary: "One of the best items that proc on %. I'm not going to list every character, but pretty much everyone has some access to % in their gems more or less, even if it's something as bad as Defender g3, and everyone can soak up % items to some extent. You just want that to be you. While this on the surface looks like a better version of Crown, not only is it not AoE, it gets nerfed with Old Bonnet. Unlike any other % triggered item, it also has a rate limit of 1 second because of being a cooldown item. Essentially, you're just hardcapped to 300dps without Hood/Necklace even if you proc %s faster than that, which is pretty frequent even without Rabbitluck.",
+        synergies: {
+            items: [
+                "S2",
+                "O2",
+                "G2",
+                "S1",
+                "G4",
+                "G3",
+                "Kunoichi Hood",
+                "Darkcloud Necklace"
+            ],
+            note: "While I do say it makes you not insta click e3 on sight, you might want to still do this, but it does come with the risk of you never seeing another % item or gem again, and then you've weakened a strong item. It's not that huge of an antisynergy, the chance you never see another % item is pretty low, but it is something to keep in mind. \n\nConversely, you might not have to be forced to buy something wretched like g2 just to activate Bow, where g2 is a good activator, but the gem really goes against what you usually want to be doing. G1 is technically an activator, but going from 50% to 60% is just not worth it, compared to being able to roll 50% twice for S1"
+        },
+        contest: [
+            {
+                character: "Dancer",
+                note: "Also starts with % at base, has multiple gems with more % on them and Crown will usually never fall off on her. The reason I think you should still take Crown is that it's better for 1 character to soak up all the % based items, and you want this to be you instead of Dancer"
+            },
+            {
+                character: "Wizard",
+                note: "People call me a coper for putting Wizard here, but it's because they straight up forget how the kit works. She starts with 30% on a spammable skill!!! She has an upgrade that puts it to a 0.5s gcd!!! And she has access to a 60% uptime innate Rabbitluck!!! Once again, the reason you should be taking it, is because you want % based items to be on you."
+            }
+        ],
+    },
+    
+    darkcloud_necklace: {
+        title: "Darkcloud Necklace",
+        description: "Damage from loot is increased 50%.",
+        tier: "A",
+        summary: "self explanatory not much to say here. Don't take it over a real item if you don't already have a very strong item, but it's worth coping with if there's nothing else",
+    },
+
+    storm_petticoat: {
+        title: "Storm Petticoat",
+        description: "Do 250 damage to all enemies when you gain invulnerability.",
+        tier: "Rabbitluck cope",
+        summary: "Defensive spam, not much to say here. S+ and you just click this over everyone else including Shadow and Heavyblade if you have G4 with Rabbitluck. \n\n",
+        synergies: {
+            items: [
+                "Rabbitluck G4",
+                "O2",
+                "E4",
+                "G4",
+                "Kunoichi Hood",
+                "Peridot Rapier",
+                "Cloud Guard",
+                "Garnet Staff",
+                "Stuffed Rabbit",
+                "Iron Greaves",
+                "Stormdance Gown"
+            ],
+            note: "While not as strong as Rabbitluck G4, even regular G4/E4 with your bread and butter S1/O2/E3 is still extremely fast at proccing this. A reminder that G4 depends on how fast you proc your other abilities, so of course the usual synergies that apply to making you a fast spammer, apply to Reaper Cloak.\n\n Technically Gemini Necklace is a synergy but... you're not clicking that item most of the time. All the usual loot synergies apply etc"
+        },
+        give: [
+            {
+                character: "Shadow",
+                note: "Has access to a lot of invuln"
+            },
+
+            {
+                character: "Heavyblade",
+                note: "Same as Shadow"
+            },
+
+        ]
+    },
+
+    holy_greatsword: {
+        title: "Holy Greatsword",
+        description: "Every 10s, grants you Smite and then slices the air around you, dealing 200 damage to nearby enemies.",
+        tier: "A- (o2 slop but good)",
+        summary: "This thing has dogshit base dps, the range is fairly small and almost no one really loves clicking this, but it *is* permanent 10% damage increase. Good thing you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod.",
+        synergies: {
+            items: [
+                "O2",
+                "Old Bonnet",
+                "Shrinemaiden's Kosode",
+                "Sacred Bow",
+                "Desert Earrings",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "Headlamp is not usually that insane on you, but items like this make it pretty good. o2 Headlamp alone halves Greatsword's cd. Another major reason you might click this is to see Obsidian Rod and have it instantly +100. I'm too lazy to list all of them, but usual item synergies and cdr apply"
+        },
+    },
+
+    sacred_bow: {
+        title: "Sacred Bow",
+        description: "Every 10s, fires a projectile at your targeted enemy that deals 250 damage. Cooldown instantly resets when you gain a buff.",
+        tier: "A",
+        summary: "This thing has dogshit base dps, but you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod. You want this item to be on you mostly because it lets you click all the random buff items (including allowing you to take Book of Cheats from a class that better uses it than you)",
+        synergies: {
+            items: [
+                "E2",
+                "O2",
+                "Book of Cheats",
+                "Timewarp Wand",
+                "Butterfly Hairpin",
+                "Usagi Kamen",
+                "Desert Earrings",
+                "Pyrite Earrings",
+                "Obsidian Rod"
+
+            ],
+            note: "I'm too lazy to list all of them because it would probably fill the screen, but usual item synergies, every buff item in the game and cdr all apply as synergies. Half the reason I want to click something like Timewarp is because I don't want a useless character like Bruiser to get her hands on an item as strong as Sacred Bow just because she starts with innate buff. While she has more gem scaling than you, she can click not even close to as many of the buff items that you can, so any excuse you can use to get it out of her hands is good."
+        },
+
+        give: [
+            {
+                character: "Wizard",
+                note: "Has buffs at base, and all the snapshot buffs can be used much nicer on her than you as all her abilities' base numbers are bigger than yours. Is also fairly loot dependent"
+            },
+
+            {
+                character: "Assassin",
+                note: "While this class is also pretty bad, she starts with higher innate access to buffs than Bruiser, is not Bruiser useless and can click buff items fairly well too. She used to be like you, click every item and deal the party's dps, and while you just do it better now, she still has very good item flexibility"
+            },
+
+        ]
+    },
+
+    desert_earring: {
+        title: "Desert Earrings",
+        description: "Every time you gain a buff, gain another random buff for 5s.",
+        tier: "A",
+        summary: "While this is completely useless on you at base, it's not that hard to get some synergy off for it. Hell, having a Dancer in the lobby is already a synergy. Buffs are multiplicative with % boost, so having 13890123 buffs is pretty good I think.",
+        synergies: {
+            items: [
+                "E2",
+                "Book of Cheats",
+                "Timewarp Wand",
+                "Butterfly Hairpin",
+                "Usagi Kamen",
+                "Sacred Bow",
+                "Shrinemaiden's Kosode",
+                "Redwhite Ribbon"
+            ],
+            note: "I'm too lazy to list all of them because it would probably fill the screen, but every buff item in the game all apply as synergies. Half the reason I want to click something like Timewarp is because I don't want a useless character like Bruiser to get her hands on an item as strong as Desert Earrings just because she starts with innate buff. While she has more gem scaling than you, she can click not even close to as many of the buff items that you can, so any excuse you can use to get it out of her hands is good."
+        },
+
+        give: [
+            {
+                character: "Wizard",
+                note: "Has buffs at base, and all the snapshot buffs can be used much nicer on her than you as all her abilities' base numbers are bigger than yours. Is also fairly loot dependent"
+            },
+
+            {
+                character: "Assassin",
+                note: "While this class is also pretty bad, she starts with higher innate access to buffs than Bruiser, is not Bruiser useless and can click buff items fairly well too. She used to be like you, click every item and deal the party's dps, and while you just do it better now, she still has very good item flexibility"
+            },
+
+        ]
+    },
+
+    ornamental_bell: {
+        title: "Ornamental Bell",
+        description: "Every 15s, grants Smite to all allies.",
+        tier: "someone should take these (support)",
+        summary: "Not much to say here, you are an inherently selfish character so you're probably not the one picking this leftover scrap up. But if you have nothing to click, don't leave this on the ground, teamwide Smite is strong.",
+        synergies: {
+            items: [
+                "O2",
+                "Sacred Bow",
+                "Desert Earrings",
+                "Shrinemaiden's Kosode",
+                "Obsidian Rod"
+            ],
+            note: "While there's more synergies, those are items you don't really want to pick up, so I didn't list them, you can use your brain."
+        }
+    },
+
+
+    purification_rod: {
+        title: "Purification Rod",
+        description: "Every 18s, using your Primary will give you (5 seconds of) Elegy",
+        tier: "B (o2 slop but mid)",
+        summary: "Elegy is good, but the cd is so long that almost no one really loves clicking this. Good thing you have o2 and claim on cdr, Miner's Headlamp, the loot boosting items and Obsidian Rod",
+        synergies: {
+            items: [
+                "O2",
+                "Caver's Cloak",
+                "Battlemaiden Armor",
+                "Miner's Headlamp",
+                "Sacred Bow",
+                "Desert Earrings",
+                "Shrinemaiden's Kosode",
+                "Obsidian Rod"
+
+            ],
+            note: "Headlamp is not usually that insane on you, but items like Rod make it insane. o2 Headlamp alone puts this at around 9s~ cd, giving you nearly perma Elegy. Another major reason you might click this is to see Obsidian Rod and have it instantly +180."
+        },
+    },
+
+    shrinemaiden_kosode: {
+        title: "Shrinemaiden's Kosode",
+        description: "",
+        tier: "A-",
+        summary: "While this is completely useless on you at base, it's not that hard to get some synergy off for it. Hell, having a Dancer in the lobby is already a synergy. 25% global pretty good",
+        synergies: {
+            items: [
+                "E2",
+                "Book of Cheats",
+                "Timewarp Wand",
+                "Butterfly Hairpin",
+                "Usagi Kamen",
+                "Sacred Bow",
+                "Shrinemaiden's Kosode",
+                "Redwhite Ribbon"
+            ],
+            note: "I'm too lazy to list all of them because it would probably fill the screen, but every buff item in the game all apply as synergies. Half the reason I want to click something like Timewarp is because I don't want a useless character like Bruiser to get her hands on an item as strong as Kosode just because she starts with innate buff. While she has more gem scaling than you, she can click not even close to as many of the buff items that you can, so any excuse you can use to get it out of her hands is good."
+        },
+
+        give: [
+            {
+                character: "Wizard",
+                note: "Has full uptime on this from literally base, not much more to say. Of course she doesn't literally always have full uptime due to leylines being that small, but her important dps will always get this at least"
+            },
+
+            {
+                character: "Assassin",
+                note: "Not that insane innately, but she does have e1/e3/g2 and it does ensure her biggest ability always has a 25% boost on it. Like you, she can also just click most buff items happily enough"
+            },
+
+        ]
+    },
+
+    golden_chime: {
+        title: "Golden Chime",
+        description: "Every 2 times you use your Defensive, gain (8 seconds of) Elegy.",
+        tier: "Rabbitluck cope",
+        summary: "Defensive spam, not much to say here. S and you just click this over everyone else if you have G4 with Rabbitluck and no other buffs to dilute Elegy with.",
+        synergies: {
+            items: [
+                "Rabbitluck G4",
+                "O2",
+                "E4",
+                "G4",
+                "Sacred Bow",
+                "Desert Earrings",
+                "Shrinemaiden's Kosode",
+                
+            ],
+            note: "E4+O2 also strong enough to maintain perma Elegy with this. While not as strong as Rabbitluck G4, even regular G4/E4 with your bread and butter S1/O2/E3 is still extremely fast at proccing this. A reminder that G4 depends on how fast you proc your other abilities, so of course the usual synergies that apply to making you a fast spammer, apply to Reaper Cloak.\n\n Technically Gemini Necklace is a synergy but... you're not clicking that item most of the time."
+        },
+        give: [
+            {
+                character: "Ancient",
+                note: "Her lategame is always based around having a low cd Defensive"
+            },
+
+            {
+                character: "Assassin",
+                note: "Has a very spammable Defensive"
+            },
+
+        ]
+    },
+
+    glittering_trumpet: {
+        title: "Glittering Trumpet",
+        description: "Every 20s, grant Rabbitluck to all allies. Cooldown cannot be reset by ability or loot effects.",
+        tier: "S+",
+        summary: "As an inherently selfish character, you don't usually like clicking most support items, however Trumpet specifically is different. Thrown on you, it's also a dps item, as you are equipped with the whole lobby's cdr and have access to o2 and can do something between halve the cd to make it permanent rl if it is on you. Just click this unless there's a VERY strong item next to it (likely as it only shows up in Garnet and Normal chests). You might want to give it up to Hammermaid/Wizard if they promise to buy o1 on sight, as their cdr tends to be faster than yours, and you want to click a non support item in the first place. Trumpet holder also becomes priority on Redwhite Ribbon.",
+        synergies: {
+            items: [
+                "O2",
+                "G4",
+                "Caver's Cloak",
+                "Redwhite Ribbon",
+                "Lonesome Pendant",
+                "Mermaid Scalemail",
+                "Quartz Shield",
+                "Pajama Hat",
+            ],
+            note: "G4 + Caver's Cloak alone is permanent rl after the first time, o2 + Windbite is nearly permanent rl. While Corset is technically a synergy, your strongest rl gem is G4 so you know. Not going to list every luck item and every buff item and every crit item and every rabbitluck cope item in the game because it would fill the screen but Rabbitluck is Rabbitluck you can guess it for yourself. Lonesome Pendant won't stack with other cdr, it sets it to 12s and leaves it there."
+        },
+    },
+
+    royal_staff: {
+        title: "Royal Staff",
+        description: "Your Special deals extra damage based on how much gold you have (1% for every 1 gold).",
+        tier: "B",
+        summary: "just give this up to someone else bro",
+        synergies: {
+            items: [
+                "O2",
+                "G2",
+                "Obsidian Rod",
+                "Rabbitluck G4"
+            ],
+        },
+    },
+
+    ballroom_gown: {
+        title: "Ballroom Gown",
+        description: "Makes you slightly luckier (10% additive luck) and slightly increases your movement speed.",
+        tier: "this exists",
+        summary: "don't waste your precious 6 item slots on just 10% luck. I guess you click this when you have nothing else to click",
+        synergies: {
+            note: "like yeah any luck based item is a synergy but it's 10% man. one gem it *is* actually strong with is G4."
+        },
+    },
+
+    mimick_rabbitfoot: {
+        title: "Mimick Rabbitfoot",
+        description: "Makes you significantly luckier (15% additive luck). Not a real rabbit's foot.",
+        tier: "B",
+        summary: "15% luck is better than Ballroom Gown, but not by that much. It still runs into the whole problem of Pyromancer needs real items for her damage",
+        synergies: {
+            items: [
+                "S1",
+                "S2",
+                "G2",
+                "G4"
+            ],
+            note: "every luck based item is a synergy, but among gems, g2 and g4 are particularly stronger than usual with 15% boost"
+        },
+    },
+
+    queen_crown: {
+        title: "Queen's Crown",
+        description: "When you have at least 20 gold, become slightly luckier (10% additive luck).\nWhen you have at least 50 gold, become dramatically luckier (30% additive luck)",
+        tier: "A-",
+        summary: "30% is a lot idk. More importantly, with 30% luck you will have to be abysmally unlucky to lose an item gamble again which is the most important reason you want to take luck items of course. Whatever you roll gets a whole +30 boost on it so if you still lose, well.",
+        synergies: {
+            items: [
+                "S1",
+                "S2",
+                "G2",
+                "G4"
+            ],
+            note: "every luck based item is a synergy i don't feel like typing allat"
+        },
+    },
+
+    silver_coin: {
+        title: "Silver Coin",
+        description: "On pickup, gain 30 gold.",
+        tier: "unrankable (qol and other misc)",
+        synergies: {
+            items: [
+                "Queen's Crown",
+                "Royal Staff",
+                "Rainbow Cape"
+            ],
+            note: "Does not count as a disabled item for Apple Plate/Fanciful Book. Which does mean it counts for Rainbow Cape"
+        },
+        summary: "It's alright for a chest 1 click, being able to buy 3 gems is a good power boost. That being said, you don't have that much strength off of just your gems since you are so loot dependent for your strength, and you should be trying to click even a semi decent item over a bit of extra gold",
+    },
+
+    butterfly_ocarina: {
+        title: "Butterfly Ocarina",
+        description: "On pickup, heal all allies for 1. Heals all allies for 1 HP every 2 fights.",
+        tier: "unrankable (qol and other misc)",
+        summary: "if you're new just click this. It's so much hp over the course of a run. You are far more useful to your team as a passive healer than having slightly more damage because you're dead",
+    },
+
+    fairy_spear: {
+        title: "Fairy Spear",
+        description: "Your Primary has a 30% larger radius and deals 40% more damage, but stops movement when used.",
+        tier: "niche",
+        synergies: {
+            items: [
+                "Midsummer Dress"
+            ]
+        },
+        summary: "just don't click this without Dress, the brain damage is not worth it. Counts as stop moving on use, so don't press it during keep movings",
+    },
+
+    moss_shield: {
+        title: "Moss Shield",
+        description: "Every 12s, using your Defensive will reset its cooldown instantly.",
+        tier: "unrankable (qol and other misc)",
+        summary: "To be fair, this is also a dps item on you with o2 + any of the damage defensives, but you are usually just taking this for the safety. This with o2 and e4 can hitless extremely dangerous failed mechs like Farrah's 4 numbers or Asha's second p2 mech. While still decent protection at base, just due to o2 or e4 existing, it's a pretty strong safety item",
+        synergies: {
+            items: [
+                "O2",
+                "E4",
+                "O4",
+                "R4",
+                "Pajama Hat",
+            ],
+            note: "Will restore both of E4's charges"
+        }
+    },
+
+    floral_bow: {
+        title: "Floral Bow",
+        description: "Every 6s, fires a projectile at your targeted enemy that deals 250 damage. Only activates while standing still.",
+        tier: "A- (o2 slop but good)",
+        summary: "A bit cancer as it requires you to stand still for it to actually work, but if you do, the base dps is alright. Also works nicely with things you want to click anyway like Lion Charm or cdr. Cdr doubly good as it puts it into E2 spammable range",
+        synergies: {
+            items: [
+                "E2",
+                "O2",
                 "Kunoichi Hood",
                 "Gladiator Helmet",
                 "Greatsword Pendant",
@@ -2235,9 +2944,79 @@ const items = {
                 "Obsidian Rod"
 
             ],
-            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies just like Pidgeon Bow. The Burn is affected by how much damage the projectile deals, which means Bonnet will apply a 250 Burn "
+            note: "some of these are common to most items but like i wanted to say that this thing has like a million synergies. Unlike every other cd item that deals damage, Floral Bow has an internal cd of 0.6~ seconds, giving it a 416~ dps at base if you get it to 0s"
         },
     },
+
+    blue_rose: {
+        title: "Blue Rose",
+        description: "Your max HP is increased by 1. Has a 50% chance of healing you for 1 and granting you 100 XP at the end of each fight.",
+        tier: "unrankable (qol and other misc)",
+        summary: "around 16%~ expected global damage and the bonus free heals are nice. Generic +1 max hp item not much to say about it. Just way worse than Darkcrystal Rose but +1 hp is +1 hp",
+
+    },
+
+    sunflower_crown: {
+        title: "Sunflower Crown",
+        description: "Your max HP is increased by 1. You become able to graze slightly into a projectile without taking damage. Slightly increases movement speed.",
+        tier: "unrankable (qol and other misc)",
+        summary: "Once upon a time you used to be able to escape enrage using this, and stay between lasers that were too tight at base hitbox size, but now no idea what difference this makes. It's still +1 max hp +1 movement speed though if you want that",
+    },
+
+    grasswoven_bracelet: {
+        title: "Grasswoven Bracelet",
+        description: "Your max HP is increased by 1. All abilities and loot's hitboxes are 30% larger. Slightly increases movement speed.",
+        tier: "unrankable (qol and other misc)",
+        summary: "Besides the +1 movement speed +1 max hp, this is fairly nice qol for you, since a lot of your loot have tiny ass range, s3 has a small range, and even at base, your Secondary can now hit eg Meg and Varo at the same time on \"change target\" which it usually can't",
+    },
+
+    snakefang_dagger: {
+        title: "Snakefang Dagger",
+        description: "Your Secondary applies (40) Poison",
+        tier: "B",
+        summary: "40 dps, synergises with items that work off of multihit as it gives you 1 hit every second for free, not much else to say.",
+        synergies: {
+            items: [
+                "E1",
+                "E2",
+                "Venom Hood",
+                "Witch's Cloak",
+                "Darkcloud Necklace"
+
+            ],
+            note: "Poison application is snapshotted, which means the initial number depends on what buffs (like E2's Abyssal Flame) and global % up (like E1's passive boost) you had when it was applied. It also scales off of the amount of Bleed the enemy has. Too lazy to add multihit based synergies or debuff based synergies but you can figure"
+        },
+    },
+
+    
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
 
 
 

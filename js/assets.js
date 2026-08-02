@@ -199,7 +199,7 @@ const assets = {
     "Pyrite Earrings": "images/items/Pyrite-Earrings.png",
     "Pyromancer": "images/characters/Pyromancer.png",
     "Quartz Shield": "images/items/Quartz-Shield.png",
-    "Queens Crown": "images/items/Queens-Crown.png",
+    "Queen's Crown": "images/items/Queens-Crown.png",
     "R1": "images/gems/R1.png",
     "R2": "images/gems/R2.png",
     "R3": "images/gems/R3.png",

@@ -1,0 +1,114 @@
+.intro #page {
+    padding-right: 30px;
+}
+
+#page-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 40px;
+}
+
+#main {
+    min-width: 0;
+}
+
+#intro-main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#intro-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: flex-end;
+}
+
+
+.article-card code {
+    display: inline-block;
+    margin-bottom: 6px;
+    padding: 4px 8px;
+
+    background: var(--surface2);
+    border-radius: 6px;
+
+    color: var(--pyro);
+    font-size: 1rem;
+}
+
+@media (max-width: 800px) {
+    #page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    #intro-sidebar {
+        position: static;
+    }
+}
+
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.guide-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+
+    text-decoration: none;
+    color: var(--text);
+}
+
+.guide-link img {
+
+    height: 56px;
+    border-radius: 8px;
+    transition: transform .15s;
+}
+
+.guide-link:hover img {
+    transform: scale(1.08);
+}
+
+.guide-link span {
+    font-size: .85rem;
+    text-align: center;
+}
+
+.guide-link:hover{
+    color: var(--teal);
+}
+
+.article-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px 32px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.15);
+}
+
+.article-card h2 {
+    font-family: "Lobster", sans-serif;
+    color: var(--fire-bright);
+    margin-top: 0;
+}
+
+.sidebar-card {
+    background: color-mix(in srgb, var(--surface) 80%, black);
+    border-left: 4px solid var(--teal);
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.sidebar-card h3 {
+    font-family: "Lobster", sans-serif;
+    margin: 0 0 10px;
+    color: var(--teal);
+    font-size: 1.2rem;
+}

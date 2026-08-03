@@ -2434,7 +2434,7 @@ const items = {
             },
             {
                 character: "Shadow",
-                note: "Doesn't care about the % part, but she uses it better than you at base, and has 2 very strong highrolls for Brightstorm and 1 decent highroll for it. With Brightstorm g1/s1 alone, she's the priority for % items now."
+                note: "Doesn't usually care about the % part, but she uses it better than you at base, and has 1 very strong highroll for Brightstorm and 2 decent ones for it. With Brightstorm alone, she's the priority for % items now."
             },
 
         ],
@@ -2649,6 +2649,12 @@ const items = {
                 note: "While this class is also pretty bad, she starts with higher innate access to buffs than Bruiser, is not Bruiser useless and can click buff items fairly well too. She used to be like you, click every item and deal the party's dps, and while you just do it better now, she still has very good item flexibility"
             },
 
+        ],
+        contest: [
+            {
+                character: "Shadow",
+                note: "She has 1 gem that gives herself Haste, 1 gem that gives a team buff every 4ish seconds and 1 gem that sometimes gives buffs in a radius around her. On the other hand, she doesn't really care about loot damage, and 2/3 of those gems are teamwide anyway"
+            }
         ]
     },
 
@@ -2681,7 +2687,12 @@ const items = {
                 character: "Assassin",
                 note: "While this class is also pretty bad, she starts with higher innate access to buffs than Bruiser, is not Bruiser useless and can click buff items fairly well too. She used to be like you, click every item and deal the party's dps, and while you just do it better now, she still has very good item flexibility"
             },
-
+        ],
+        similar: [
+            {
+                character: "Shadow",
+                note: "She has 1 gem that gives herself Haste, 1 gem that gives a team buff every 4ish seconds and 1 gem that sometimes gives buffs in a radius around her. On the other hand, her damage is usually much lower than yours, she uses snapshot buffs poorly due to Shackles, and 2/3 of those gems are teamwide anyway"
+            }
         ]
     },
 
@@ -2754,6 +2765,12 @@ const items = {
                 note: "Not that insane innately, but she does have e1/e3/g2 and it does ensure her biggest ability always has a 25% boost on it. Like you, she can also just click most buff items happily enough"
             },
 
+        ],
+        contest: [
+            {
+                character: "Shadow",
+                note: "She has 1 gem that gives herself Haste, 1 gem that gives a team buff every 4ish seconds and 1 gem that sometimes gives buffs in a radius around her. On the other hand, her damage is usually lower than yours, and 2/3 of those gems are teamwide anyway"
+            }
         ]
     },
 

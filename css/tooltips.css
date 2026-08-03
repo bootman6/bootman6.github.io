@@ -1,0 +1,32 @@
+.term {
+    color: var(--teal);
+    cursor: help;
+    text-shadow:
+        0 0 4px color-mix(in srgb, var(--teal) 50%, transparent),
+        0 0 10px color-mix(in srgb, var(--teal) 20%, transparent);
+}
+
+#tooltip {
+    position: absolute;
+    display: flex;
+    gap: 12px;
+    max-width: 280px;
+    padding: 12px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .1s;
+}
+
+#tooltip.show {
+    opacity: 1;
+}
+
+#tooltip img {
+    width: 40px;
+    height: 40px;
+}

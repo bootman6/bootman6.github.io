@@ -135,3 +135,39 @@
     font-size: 1.5rem;
 }
 
+.guide-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0 12px;
+
+    font-size: .75rem;
+    font-weight: 700;
+    
+    letter-spacing: .12em;
+    color: var(--muted);
+}
+
+.guide-group::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+
+.guide-group.full {
+    color: var(--muted);
+}
+
+.guide-group.mostly {
+    color: var(--muted);
+}
+
+.guide-group.dlc {
+    color: var(--muted);
+}
+
+.guide-group.legacy {
+    color: var(--muted);
+}

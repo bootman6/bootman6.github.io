@@ -175,7 +175,7 @@ window.onload = () => {
         },
         {
             id: "B",
-            description: "Decent early game items, but often end up falling off hard by lategame. While Timespace technically falls under this too, that item is a bit too obscene early and can be built around lategame, to put it here"
+            description: "Either mediocre damage up items or decent early game items, that often end up falling off hard by lategame. While Timespace technically falls under this too, that item is a bit too obscene early and can be built around lategame, to put it here"
         },
         {
             id: "someone should take these (support)",
@@ -183,7 +183,7 @@ window.onload = () => {
         },
         {
             id: "unrankable (qol and other misc)",
-            description: "These are usually dogshit for dps, but you could potentially choose to click these for qol reasons or to be able to survive more"
+            description: "Either have other reasons to make them unrankable or are usually dogshit for dps, but you could potentially choose to click these for qol reasons or to be able to survive more"
         },
         {
             id: "this exists",

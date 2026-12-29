@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Pyromancer Guide</title>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/embers.css">
+	<link rel="stylesheet" href="../css/intro.css">
+	<link rel="stylesheet" href="../css/gem_calc.css">
+</head>
+
+<body class="intro">
+	<div id="embers"></div>
+
+	<div id="page">
+		<div id="page-layout">
+
+
+			<main id="main">
+
+				<header id="header">
+					<div id="pyro-wrapper">
+						<img src="../images/characters/spin-cropped.gif" id="pyro-gif" alt="Pyromancer">
+						<div id="pyro-embers"></div>
+					</div>
+
+					<div id="header-text">
+						<h1>how 2 hold 4 buttons down</h1>
+						<p class="subtitle">a pyromancer guide</p>
+
+						<nav id="navbar">
+							<a href="../index.html">Intro</a>
+							<a href="gems.html">Gems</a>
+							<a href="items.html">Items</a>
+							<a href="#" class="active">nerd stuff</a>
+						</nav>
+					</div>
+				</header>
+
+				<div id="calc-main">
+					<section class="article-card" id="gem-calc">
+						<h2>gem loadout calculator</h2>
+						<p class="note">fun fact, i actually switched into making a whole site because i didn't know how to represent this shit in a proper sheet. this was simmed + verified by me checking in game. pick a gem for each slot and it'll tell you roughly what you can expect.</p>
+
+						<div class="switches">
+							<div class="gc-group">
+								<button class="gc-btn rot active" id="rot-hold4">hold 4 (4 > 3 > 2 > 1)</button>
+								<button class="gc-btn rot" id="rot-real">real(ish) rotation (3 > 1 > 4 > 2)</button>
+							</div>
+							<div class="gc-group">
+								<button class="gc-btn crit active" id="crit-pre">pre-crit</button>
+								<button class="gc-btn crit" id="crit-post">post-crit</button>
+							</div>
+						</div>
+
+						<div class="gem-selectors">
+					<label class="gem-slot">
+						<span>primary</span>
+						<div class="slot-pick">
+							<img id="gi-P" src="../images/abilities/N1.png" alt="">
+							<select id="gem-P" autocomplete="off"></select>
+						</div>
+					</label>
+					<label class="gem-slot">
+						<span>secondary</span>
+						<div class="slot-pick">
+							<img id="gi-S" src="../images/abilities/N2.png" alt="">
+							<select id="gem-S" autocomplete="off"></select>
+						</div>
+					</label>
+					<label class="gem-slot">
+						<span>special</span>
+						<div class="slot-pick">
+							<img id="gi-X" src="../images/abilities/N3.png" alt="">
+							<select id="gem-X" autocomplete="off"></select>
+						</div>
+					</label>
+					<label class="gem-slot">
+						<span>defensive</span>
+						<div class="slot-pick">
+							<img id="gi-D" src="../images/abilities/N4.png" alt="">
+							<select id="gem-D" autocomplete="off"></select>
+						</div>
+					</label>
+						</div>
+
+						<div class="result-card">
+							<div class="big-dps">
+								<span class="num" id="g-total"></span><span class="unit">DPS</span>
+								<span class="delta" id="g-delta"></span>
+							</div>
+							<div class="sub-dps">that's against <b id="g-base"></b> with no gems at all. before crit it's <span id="g-raw"></span> (crit multiplies it by <span id="g-critMult"></span>).</div>
+
+							<div class="lower">
+								<div class="distribution">
+									<div id="g-pie" role="img" aria-label="damage distribution"></div>
+									<ul class="legend">
+							<li class="p">
+								<span class="swatch"></span>
+								<span class="lab">primary</span>
+								<span class="val"><span class="pct"><span id="g-pp"></span>%</span> (<span id="g-p"></span> dps)</span>
+							</li>
+							<li class="s">
+								<span class="swatch"></span>
+								<span class="lab">secondary</span>
+								<span class="val"><span class="pct"><span id="g-sp"></span>%</span> (<span id="g-s"></span> dps)</span>
+							</li>
+							<li class="x">
+								<span class="swatch"></span>
+								<span class="lab">special</span>
+								<span class="val"><span class="pct"><span id="g-xp"></span>%</span> (<span id="g-x"></span> dps)</span>
+							</li>
+							<li class="d">
+								<span class="swatch"></span>
+								<span class="lab">defensive</span>
+								<span class="val"><span class="pct"><span id="g-dp"></span>%</span> (<span id="g-d"></span> dps)</span>
+							</li>
+									</ul>
+								</div>
+
+								<div class="stat-line">
+							<div>every <span><span id="g-spint"></span>s</span> a special goes off</div>
+							<div><span id="g-spm"></span> specials a minute</div>
+							<div><span id="g-prm"></span> primaries a minute</div>
+							<div><span id="g-worst"></span> dps if all % miss</div>
+							<div><span id="g-best"></span> dps if all % hit</div>
+								</div>
+
+								<p class="note foot">*every loadout was simulated over 3000 fights of 300 seconds</p>
+							</div>
+						</div>
+					</section>
+				</div>
+
+			</main>
+
+
+			<aside id="intro-sidebar">
+
+			<div class="sidebar-card">
+				<h3>oGCDs (internal cooldowns)</h3>
+				<p class="small">oGCD means off the global cooldown, any ability without a GCD. these abilities can be used between your normal GCD abilities and don't use up a GCD, but each one still has a timer between when the next one can be used (even if visually it says it's at 0s cooldown.)</p>
+				<div class="sent">
+					<p>
+						<span class="gem"><img class="ico" src="../images/abilities/N1.png" alt="Primary" title="Primary">Primary</span>
+						has an oGCD of <span class="v">1s</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/abilities/N4.png" alt="Defensive" title="Defensive">Defensive</span>
+						has an oGCD of <span class="v">0.7s</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/gems/S1.png" alt="S1" title="S1">Sapphire Primary</span>
+						has an oGCD of <span class="v">0.7s</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/gems/E3.png" alt="E3" title="E3">Emerald Special</span>
+						has an oGCD of <span class="v">1s</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/gems/E4.png" alt="E4" title="E4">Emerald Defensive</span>
+						has an oGCD of <span class="v">1s</span>.
+					</p>
+				</div>
+			</div>
+
+			<div class="sidebar-card">
+				<h3>slowdowns / speed ups</h3>
+				<p class="small">speed as a percentage of regular speed, for the duration given.</p>
+				<div class="sent">
+					<p>
+						<span class="gem"><img class="ico" src="../images/abilities/N1.png" alt="Primary" title="Primary">Primary</span>
+						runs at <span class="v">40%</span> speed for <span class="v">400ms</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/gems/R1.png" alt="R1" title="R1">Ruby Primary</span>
+						runs at <span class="v">40%</span> speed for <span class="v">800ms</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/abilities/N2.png" alt="Secondary" title="Secondary">Secondary</span>
+						runs at <span class="v">100%</span> speed for <span class="v">1400ms</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/abilities/N3.png" alt="Special" title="Special">Special</span>
+						runs at <span class="v">100%</span> speed for <span class="v">800ms</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/gems/S3.png" alt="S3" title="S3">Sapphire Special</span>
+						runs at <span class="v">100%</span> speed for <span class="v">1400ms</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/gems/G3.png" alt="G3" title="G3">Garnet Special</span>
+						runs at <span class="v">100%</span> speed for <span class="v">1400ms</span>.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/abilities/N4.png" alt="Defensive" title="Defensive">Defensive</span>
+						runs at <span class="v">150%</span> speed for <span class="v">1400ms</span>.
+					</p>
+				</div>
+				<p class="small">each ability here starts a speed change for the time shown. abilities that aren't listed don't change anything.</p>
+				<p class="small">a new speed change replaces whatever is running, which is why even 100% matters for ending a slowdown that's still going. for Primary (40% for 400ms) then Secondary (100%) puts you back at normal speed straight away. this works with oGCD to GCD, GCD to oGCD and oGCD to oGCD.</p>
+			</div>
+
+			<div class="sidebar-card">
+				<h3>bullet clear radius</h3>
+				<div class="sent">
+					<p>
+						<span class="gem"><img class="ico" src="../images/abilities/N4.png" alt="Defensive" title="Defensive">Defensive</span>
+						clears bullets in a <span class="v">200px</span> radius.
+					</p>
+					<p>
+						<span class="gem"><img class="ico" src="../images/gems/S3.png" alt="S3" title="S3">Sapphire Special</span>
+						clears bullets in a <span class="v">266px</span> radius.
+					</p>
+				</div>
+				<p class="small">200px is the smallest in the game. S3 has around the same delay as Defender, don't even bother trying to bullet clear with this.</p>
+			</div>
+
+			<div class="sidebar-card">
+				<h3>gem interactions</h3>
+				<h4 class="guide-group">avoid</h4>
+				<ul class="notes">
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/G2.png" alt="">G2</span>
+							+
+							<span class="gem"><img class="ico" src="../images/gems/E1.png" alt="">E1</span>
+							/
+							<span class="gem"><img class="ico" src="../images/gems/E3.png" alt="">E3</span>
+						</b></div>
+						<p>These don't get the Omegacharge from G2.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/O1.png" alt="">O1</span>
+							+
+							<span class="gem"><img class="ico" src="../images/gems/E3.png" alt="">E3</span>
+						</b></div>
+						<p>E3 doesn't get the Supercharge from O1.</p>
+					</li>
+				</ul>
+
+				<h4 class="guide-group">with items</h4>
+				<ul class="notes">
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/E3.png" alt="">E3</span>
+							+ Necronomicon / Nova Crown
+						</b></div>
+						<p>Neither resets E3. E3 does gain a charge from Necronomicon, but not from Nova Crown.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/E1.png" alt="">E1</span>
+							+
+							<span class="gem"><img class="ico" src="../images/gems/G4.png" alt="">G4</span>
+						</b></div>
+						<p>E1 doesn't count as an ability towards G4's reset.</p>
+					</li>
+				</ul>
+
+				<h4 class="guide-group">other random stuff</h4>
+				<ul class="notes">
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/O4.png" alt="">O4</span>
+							+
+							<span class="gem"><img class="ico" src="../images/gems/E3.png" alt="">E3</span>
+						</b></div>
+						<p>E3 can't be reset, but it does get the Supercharge from O4.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/E1.png" alt="">E1</span>
+							+
+							<span class="gem"><img class="ico" src="../images/abilities/N4.png" alt="">Defensive</span>
+						</b></div>
+						<p>E1 does get the Defensive's charge (the Supercharge from O4). It's used up the next time Secondary is pressed.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/R2.png" alt="">R2</span>
+							/
+							<span class="gem"><img class="ico" src="../images/gems/O4.png" alt="">O4</span>
+							+
+							<span class="gem"><img class="ico" src="../images/gems/E1.png" alt="">E1</span>
+						</b></div>
+						<p>E1 does get their Supercharge.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/O2.png" alt="">O2</span>
+							+
+							<span class="gem"><img class="ico" src="../images/gems/E3.png" alt="">E3</span>
+						</b></div>
+						<p>E3 can't be reset, but it can be reduced, so O2 works.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							supercharge / omegacharge +
+							<span class="gem"><img class="ico" src="../images/gems/G3.png" alt="">G3</span>
+						</b></div>
+						<p>Both count as a charge for G3's effect.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/O3.png" alt="">O3</span>
+							/
+							<span class="gem"><img class="ico" src="../images/gems/S1.png" alt="">S1</span>
+							+ charge
+						</b></div>
+						<p>Only the first use is charged, not the second.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/O3.png" alt="">O3</span>
+							/
+							<span class="gem"><img class="ico" src="../images/gems/S1.png" alt="">S1</span>
+							+ reset effects
+						</b></div>
+						<p>Both charges are restored.</p>
+					</li>
+					<li>
+						<div class="what"><b>
+							<span class="gem"><img class="ico" src="../images/gems/G3.png" alt="">G3</span>
+							+ obsidian rod / snapshot
+						</b></div>
+						<p>These count for both hits.</p>
+					</li>
+				</ul>
+			</div>
+
+			</aside>
+
+		</div>
+	</div>
+
+	<script src="../js/background.js"></script>
+	<script src="../js/gem_data.js"></script>
+	<script src="../js/gem_calc.js"></script>
+</body>
+
+</html>

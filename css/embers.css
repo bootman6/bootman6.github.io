@@ -1,3 +1,4 @@
+/* glow coming off of her and a bit of positioning for the image itself wows really insightful comment here */
 #pyro-gif {
     filter:
         drop-shadow(0 0 12px var(--fire))
@@ -9,14 +10,16 @@
     flex-shrink: 0;
 }
 
-
-#pyro-wrapper {
-    position: relative;
-    display: inline-block;
+/* the shape for both embers, colour is picked by background js, animation is replaced by pyro-drift for the pyro ones also by background js  */
+.ember {
+    position: absolute;
+    border-radius: 40% 60% 50% 70%;
+    filter: blur(.4px);
+    animation: drift linear infinite;
 }
 
 
-
+/* positioning the embers that just swish off pyro, without this they start at her head instead */
 #pyro-embers {
     position: absolute;
     inset: 0;
@@ -24,13 +27,21 @@
     pointer-events: none;
     z-index: 1;
 }
-
-#pyro-embers .ember {
-    position: absolute;
-    border-radius: 40% 60% 50% 70%;
-    filter: blur(.4px);
+#pyro-wrapper {
+    position: relative;
+    display: inline-block;
 }
 
+/* positioning for the background embers, without this they're not even on screen anymore wow you're welcome future boot for this incredible insightful comment */
+#embers {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+/* both ember animations */
 @keyframes pyro-drift {
     0% {
         transform:
@@ -80,27 +91,6 @@
     }
 }
 
-#embers {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 0;
-}
-
-.ember {
-    position: absolute;
-    border-radius: 40% 60% 50% 70%;
-    background:
-        radial-gradient(circle at 35% 35%,
-            #fff7c5 0%,
-            #ffd36b 20%,
-            #ff8b3d 55%,
-            rgba(255,90,20,.2) 100%);
-
-    filter: blur(.4px);
-    animation: drift linear infinite;
-}
 
 @keyframes drift {
     0% {

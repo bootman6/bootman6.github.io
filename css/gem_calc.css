@@ -219,24 +219,28 @@
 
 /*****SIDEBAR**************************************************************/
 
+/* one solid panel, flush with the top, right and bottom of the page.
+   the negative margins cancel out the padding on #page */
 #intro-sidebar {
 	display: block;
 	box-sizing: border-box;
-	padding: 0 0 30px 0;
+	margin: -30px -30px -30px 0;
+	padding: 6px 0 30px;
+	background: var(--sidebar);
+	border-left: 2px solid var(--teal);
 	font-size: 1.1rem;
 }
 
 #intro-sidebar .sidebar-card {
 	width: 100%;
 	box-sizing: border-box;
-	margin-bottom: 22px;
 	padding: 22px 28px 24px;
-	background: var(--sidebar);
 	border: 0;
-	border-left: 2px solid var(--teal);
 }
 
-#intro-sidebar .sidebar-card:last-child { margin-bottom: 0; }
+@media (max-width: 800px) {
+	#intro-sidebar { margin: 30px -30px -30px; }
+}
 
 #intro-sidebar .sidebar-card h3 {
 	margin: 0 0 16px;

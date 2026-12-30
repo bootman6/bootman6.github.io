@@ -1,3 +1,5 @@
 # python cache
 __pycache__/
 *.pyc
+sim/best_rotation_precomputed.py
+js/gem_data_best.js

@@ -166,17 +166,17 @@
 	border-radius: 50%;
 	/* one line per slice: colour, where it starts, where it ends (clockwise from the top) */
 	background: conic-gradient(
-		#ff7648 0% var(--p-end),
-		#ffb07c var(--p-end) var(--s-end),
-		#c4472f var(--s-end) var(--x-end),
-		#7d3224 var(--x-end) 100%
+		#ff4a4a 0% var(--p-end),
+		#ff8f8f var(--p-end) var(--s-end),
+		#c22f3d var(--s-end) var(--x-end),
+		#7a1f2b var(--x-end) 100%
 	);
 }
 
-.legend .p .swatch { background: #ff7648; }
-.legend .s .swatch { background: #ffb07c; }
-.legend .x .swatch { background: #c4472f; }
-.legend .d .swatch { background: #7d3224; }
+.legend .p .swatch { background: #ff4a4a; }
+.legend .s .swatch { background: #ff8f8f; }
+.legend .x .swatch { background: #c22f3d; }
+.legend .d .swatch { background: #7a1f2b; }
 
 .legend {
 	flex: 0 1 auto;
@@ -219,8 +219,6 @@
 
 /*****SIDEBAR**************************************************************/
 
-/* one solid panel, flush with the top, right and bottom of the page.
-   the negative margins cancel out the padding on #page */
 #intro-sidebar {
 	display: block;
 	box-sizing: border-box;

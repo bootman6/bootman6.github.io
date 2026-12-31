@@ -274,7 +274,8 @@
 .sent .ico { width: 28px; height: 28px; margin: -4px 6px 0 0; }
 
 
-#intro-sidebar .guide-group { margin: 22px 0 8px; }
+#intro-sidebar .guide-group { margin: 22px 0 8px; font-size: 1.1rem; }
+#intro-sidebar .guide-group::after { height: 2px; }
 #intro-sidebar h3 + .guide-group { margin-top: 0; }
 
 .notes {

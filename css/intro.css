@@ -38,6 +38,17 @@
     font-size: 1rem;
 }
 
+#intro-main .article-card {
+	font-size: 1.15rem;
+	line-height: 1.6;
+	color: var(--muted);
+}
+
+#intro-main .article-card code {
+	font-family: inherit;
+	font-size: inherit;
+}
+
 @media (max-width: 800px) {
     #page-layout {
         grid-template-columns: 1fr;
